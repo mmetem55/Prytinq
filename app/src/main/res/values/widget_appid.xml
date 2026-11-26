@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Package name used by shortcuts.xml (debug builds override this in src/debug). -->
+    <string name="widget_app_id" translatable="false">com.mmetem55.prytinq</string>
+</resources>

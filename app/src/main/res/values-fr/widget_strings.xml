@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">État de l’imprimante</string>
+    <string name="widget_status_desc">État, niveaux d’encre et actions rapides</string>
+    <string name="widget_actions_name">Actions rapides</string>
+    <string name="widget_actions_desc">Impression, page de test, numérisation et connexion en un geste</string>
+    <string name="widget_act_photo">Imprimer la dernière photo</string>
+    <string name="widget_act_photo_short">Photo</string>
+    <string name="widget_act_test">Page de test</string>
+    <string name="widget_act_scan">Numériser</string>
+    <string name="widget_act_connect">Connecter</string>
+    <string name="widget_act_open">Ouvrir</string>
+    <string name="widget_no_printer">Aucune imprimante</string>
+    <string name="widget_no_printer_hint">Aucune imprimante — touchez pour ouvrir</string>
+    <string name="widget_not_connected">Non connectée</string>
+    <string name="widget_connected">Connectée</string>
+    <string name="widget_stale">dernier connu</string>
+    <string name="widget_printing_job">Impression : %1$s</string>
+    <string name="widget_lowest_ink">encre minimale %1$d%%</string>
+    <string name="widget_ink_none">Niveaux d’encre non communiqués</string>
+    <string name="widget_tile_printer_label">Imprimante</string>
+    <string name="widget_tile_scan_label">Numériser</string>
+    <string name="widget_dyn_open">Ouvrir %1$s</string>
+    <string name="widget_sc_scan_short">Numériser</string>
+    <string name="widget_sc_scan_long">Numériser un document</string>
+    <string name="widget_sc_test_short">Page de test</string>
+    <string name="widget_sc_test_long">Imprimer une page de test</string>
+    <string name="widget_sc_photo_short">Dernière photo</string>
+    <string name="widget_sc_photo_long">Imprimer la dernière photo</string>
+    <string name="widget_photo_none">Aucune photo trouvée — choisissez-en une</string>
+    <string name="widget_sc_connect_short">Connecter</string>
+    <string name="widget_sc_connect_long">Connecter l’imprimante</string>
+</resources>

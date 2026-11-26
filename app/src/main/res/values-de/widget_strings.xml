@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">Druckerstatus</string>
+    <string name="widget_status_desc">Status, Tintenstand und Schnellaktionen</string>
+    <string name="widget_actions_name">Schnellaktionen</string>
+    <string name="widget_actions_desc">Drucken, Testseite, Scan und Verbinden mit einem Tipp</string>
+    <string name="widget_act_photo">Letztes Foto drucken</string>
+    <string name="widget_act_photo_short">Foto</string>
+    <string name="widget_act_test">Testseite</string>
+    <string name="widget_act_scan">Scannen</string>
+    <string name="widget_act_connect">Verbinden</string>
+    <string name="widget_act_open">Öffnen</string>
+    <string name="widget_no_printer">Kein Drucker</string>
+    <string name="widget_no_printer_hint">Kein Drucker – zum Öffnen tippen</string>
+    <string name="widget_not_connected">Nicht verbunden</string>
+    <string name="widget_connected">Verbunden</string>
+    <string name="widget_stale">zuletzt bekannt</string>
+    <string name="widget_printing_job">Druckt: %1$s</string>
+    <string name="widget_lowest_ink">niedrigster Stand %1$d%%</string>
+    <string name="widget_ink_none">Tintenstand nicht gemeldet</string>
+    <string name="widget_tile_printer_label">Drucker</string>
+    <string name="widget_tile_scan_label">Scannen</string>
+    <string name="widget_dyn_open">%1$s öffnen</string>
+    <string name="widget_sc_scan_short">Scannen</string>
+    <string name="widget_sc_scan_long">Dokument scannen</string>
+    <string name="widget_sc_test_short">Testseite</string>
+    <string name="widget_sc_test_long">Testseite drucken</string>
+    <string name="widget_sc_photo_short">Letztes Foto</string>
+    <string name="widget_sc_photo_long">Letztes Foto drucken</string>
+    <string name="widget_photo_none">Kein Foto gefunden – bitte eines wählen</string>
+    <string name="widget_sc_connect_short">Verbinden</string>
+    <string name="widget_sc_connect_long">Drucker verbinden</string>
+</resources>

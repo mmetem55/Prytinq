@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Seed color: HP's printer-blue (#0073E6) run through Material 3's tonal-palette generator. Used both here and in Theme.kt. -->
+    <color name="md_theme_light_background">#FFFFFF</color>
+    <color name="md_theme_dark_background">#000000</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

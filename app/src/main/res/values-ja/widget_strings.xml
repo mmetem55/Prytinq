@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">プリンターの状態</string>
+    <string name="widget_status_desc">状態、インク残量、クイック操作</string>
+    <string name="widget_actions_name">クイック操作</string>
+    <string name="widget_actions_desc">ワンタップで印刷、テストページ、スキャン、接続</string>
+    <string name="widget_act_photo">最新の写真を印刷</string>
+    <string name="widget_act_photo_short">写真</string>
+    <string name="widget_act_test">テストページ</string>
+    <string name="widget_act_scan">スキャン</string>
+    <string name="widget_act_connect">接続</string>
+    <string name="widget_act_open">開く</string>
+    <string name="widget_no_printer">プリンターなし</string>
+    <string name="widget_no_printer_hint">プリンターなし — タップして開く</string>
+    <string name="widget_not_connected">未接続</string>
+    <string name="widget_connected">接続済み</string>
+    <string name="widget_stale">最後の状態</string>
+    <string name="widget_printing_job">印刷中: %1$s</string>
+    <string name="widget_lowest_ink">最低インク残量 %1$d%%</string>
+    <string name="widget_ink_none">インク残量は報告されません</string>
+    <string name="widget_tile_printer_label">プリンター</string>
+    <string name="widget_tile_scan_label">スキャン</string>
+    <string name="widget_dyn_open">%1$sを開く</string>
+    <string name="widget_sc_scan_short">スキャン</string>
+    <string name="widget_sc_scan_long">書類をスキャン</string>
+    <string name="widget_sc_test_short">テストページ</string>
+    <string name="widget_sc_test_long">テストページを印刷</string>
+    <string name="widget_sc_photo_short">最新の写真</string>
+    <string name="widget_sc_photo_long">最新の写真を印刷</string>
+    <string name="widget_photo_none">写真が見つかりません。選択してください</string>
+    <string name="widget_sc_connect_short">接続</string>
+    <string name="widget_sc_connect_long">プリンターを接続</string>
+</resources>

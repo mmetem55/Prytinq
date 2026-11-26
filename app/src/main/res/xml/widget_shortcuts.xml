@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="@string/widget_app_id"
+            android:targetClass="com.mmetem55.prytinq.MainActivity">
+            <parameter android:name="feature" android:key="featureParam" />
+        </intent>
+    </capability>
+    <shortcut
+        android:shortcutId="widget_scan"
+        android:enabled="true"
+        android:icon="@drawable/widget_sc_scan"
+        android:shortcutShortLabel="@string/widget_sc_scan_short"
+        android:shortcutLongLabel="@string/widget_sc_scan_long">
+        <intent
+            android:action="com.mmetem55.prytinq.action.SCAN"
+            android:targetPackage="@string/widget_app_id"
+            android:targetClass="com.mmetem55.prytinq.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="@array/widget_feature_scan_syn" />
+        </capability-binding>
+    </shortcut>
+    <shortcut
+        android:shortcutId="widget_test"
+        android:enabled="true"
+        android:icon="@drawable/widget_sc_test"
+        android:shortcutShortLabel="@string/widget_sc_test_short"
+        android:shortcutLongLabel="@string/widget_sc_test_long">
+        <intent
+            android:action="com.mmetem55.prytinq.action.PRINT_TEST"
+            android:targetPackage="@string/widget_app_id"
+            android:targetClass="com.mmetem55.prytinq.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="@array/widget_feature_test_syn" />
+        </capability-binding>
+    </shortcut>
+    <shortcut
+        android:shortcutId="widget_photo"
+        android:enabled="true"
+        android:icon="@drawable/widget_sc_photo"
+        android:shortcutShortLabel="@string/widget_sc_photo_short"
+        android:shortcutLongLabel="@string/widget_sc_photo_long">
+        <intent
+            android:action="com.mmetem55.prytinq.action.PRINT_LAST_PHOTO"
+            android:targetPackage="@string/widget_app_id"
+            android:targetClass="com.mmetem55.prytinq.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="@array/widget_feature_photo_syn" />
+        </capability-binding>
+    </shortcut>
+    <shortcut
+        android:shortcutId="widget_connect"
+        android:enabled="true"
+        android:icon="@drawable/widget_sc_connect"
+        android:shortcutShortLabel="@string/widget_sc_connect_short"
+        android:shortcutLongLabel="@string/widget_sc_connect_long">
+        <intent
+            android:action="com.mmetem55.prytinq.action.CONNECT"
+            android:targetPackage="@string/widget_app_id"
+            android:targetClass="com.mmetem55.prytinq.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="@array/widget_feature_connect_syn" />
+        </capability-binding>
+    </shortcut>
+</shortcuts>

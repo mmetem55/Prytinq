@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="widget_feature_scan_syn" translatable="false">
+        <item>scan</item>
+        <item>scanner</item>
+        <item>scan document</item>
+        <item>scan a document</item>
+        <item>tara</item>
+        <item>tarama</item>
+        <item>belge tara</item>
+        <item>belgeyi tara</item>
+    </string-array>
+    <string-array name="widget_feature_test_syn" translatable="false">
+        <item>test page</item>
+        <item>print test page</item>
+        <item>print a test page</item>
+        <item>test sayfası</item>
+        <item>test sayfası yazdır</item>
+    </string-array>
+    <string-array name="widget_feature_photo_syn" translatable="false">
+        <item>last photo</item>
+        <item>print last photo</item>
+        <item>print the last photo</item>
+        <item>son fotoğraf</item>
+        <item>son fotoğrafı yazdır</item>
+    </string-array>
+    <string-array name="widget_feature_connect_syn" translatable="false">
+        <item>connect</item>
+        <item>connect printer</item>
+        <item>connect the printer</item>
+        <item>bağlan</item>
+        <item>yazıcıya bağlan</item>
+    </string-array>
+</resources>

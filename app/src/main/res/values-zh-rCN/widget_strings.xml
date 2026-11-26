@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">打印机状态</string>
+    <string name="widget_status_desc">状态、墨水量和快捷操作</string>
+    <string name="widget_actions_name">快捷操作</string>
+    <string name="widget_actions_desc">一键打印、测试页、扫描和连接</string>
+    <string name="widget_act_photo">打印最近照片</string>
+    <string name="widget_act_photo_short">照片</string>
+    <string name="widget_act_test">测试页</string>
+    <string name="widget_act_scan">扫描</string>
+    <string name="widget_act_connect">连接</string>
+    <string name="widget_act_open">打开</string>
+    <string name="widget_no_printer">无打印机</string>
+    <string name="widget_no_printer_hint">无打印机 — 点按打开</string>
+    <string name="widget_not_connected">未连接</string>
+    <string name="widget_connected">已连接</string>
+    <string name="widget_stale">最近已知</string>
+    <string name="widget_printing_job">正在打印：%1$s</string>
+    <string name="widget_lowest_ink">最低墨量 %1$d%%</string>
+    <string name="widget_ink_none">未报告墨水量</string>
+    <string name="widget_tile_printer_label">打印机</string>
+    <string name="widget_tile_scan_label">扫描</string>
+    <string name="widget_dyn_open">打开 %1$s</string>
+    <string name="widget_sc_scan_short">扫描</string>
+    <string name="widget_sc_scan_long">扫描文档</string>
+    <string name="widget_sc_test_short">测试页</string>
+    <string name="widget_sc_test_long">打印测试页</string>
+    <string name="widget_sc_photo_short">最近照片</string>
+    <string name="widget_sc_photo_long">打印最近一张照片</string>
+    <string name="widget_photo_none">未找到照片 — 请选择一张</string>
+    <string name="widget_sc_connect_short">连接</string>
+    <string name="widget_sc_connect_long">连接打印机</string>
+</resources>

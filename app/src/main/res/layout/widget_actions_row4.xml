@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:padding="2dp" android:background="@drawable/widget_bg">
+<FrameLayout android:id="@+id/widget_btn_photo" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/widget_btn_bg" android:contentDescription="@string/widget_act_photo">
+<ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_gravity="center" android:src="@drawable/widget_ic_photo" />
+</FrameLayout>
+<FrameLayout android:id="@+id/widget_btn_test" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/widget_btn_bg" android:contentDescription="@string/widget_act_test">
+<ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_gravity="center" android:src="@drawable/widget_ic_print" />
+</FrameLayout>
+<FrameLayout android:id="@+id/widget_btn_scan" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/widget_btn_bg" android:contentDescription="@string/widget_act_scan">
+<ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_gravity="center" android:src="@drawable/widget_ic_scan" />
+</FrameLayout>
+<FrameLayout android:id="@+id/widget_btn_connect" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/widget_btn_bg" android:contentDescription="@string/widget_act_connect">
+<ImageView android:layout_width="16dp" android:layout_height="16dp" android:layout_gravity="center" android:src="@drawable/widget_ic_usb" />
+</FrameLayout>
+</LinearLayout>

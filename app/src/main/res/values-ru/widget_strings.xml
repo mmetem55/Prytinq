@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">Состояние принтера</string>
+    <string name="widget_status_desc">Состояние, уровни чернил и быстрые действия</string>
+    <string name="widget_actions_name">Быстрые действия</string>
+    <string name="widget_actions_desc">Печать, пробная страница, сканирование и подключение в одно касание</string>
+    <string name="widget_act_photo">Печать последнего фото</string>
+    <string name="widget_act_photo_short">Фото</string>
+    <string name="widget_act_test">Пробная страница</string>
+    <string name="widget_act_scan">Сканировать</string>
+    <string name="widget_act_connect">Подключить</string>
+    <string name="widget_act_open">Открыть</string>
+    <string name="widget_no_printer">Нет принтера</string>
+    <string name="widget_no_printer_hint">Нет принтера — нажмите, чтобы открыть</string>
+    <string name="widget_not_connected">Не подключён</string>
+    <string name="widget_connected">Подключён</string>
+    <string name="widget_stale">последнее известное</string>
+    <string name="widget_printing_job">Печать: %1$s</string>
+    <string name="widget_lowest_ink">минимум чернил %1$d%%</string>
+    <string name="widget_ink_none">Уровни чернил не сообщаются</string>
+    <string name="widget_tile_printer_label">Принтер</string>
+    <string name="widget_tile_scan_label">Сканер</string>
+    <string name="widget_dyn_open">Открыть %1$s</string>
+    <string name="widget_sc_scan_short">Сканировать</string>
+    <string name="widget_sc_scan_long">Сканировать документ</string>
+    <string name="widget_sc_test_short">Пробная страница</string>
+    <string name="widget_sc_test_long">Напечатать пробную страницу</string>
+    <string name="widget_sc_photo_short">Последнее фото</string>
+    <string name="widget_sc_photo_long">Напечатать последнее фото</string>
+    <string name="widget_photo_none">Фото не найдено — выберите вручную</string>
+    <string name="widget_sc_connect_short">Подключить</string>
+    <string name="widget_sc_connect_long">Подключить принтер</string>
+</resources>

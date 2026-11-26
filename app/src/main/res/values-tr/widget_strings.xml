@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">Yazıcı durumu</string>
+    <string name="widget_status_desc">Yazıcı durumu, mürekkep seviyeleri ve hızlı eylemler</string>
+    <string name="widget_actions_name">Hızlı eylemler</string>
+    <string name="widget_actions_desc">Tek dokunuşla yazdır, test sayfası, tara ve bağlan</string>
+    <string name="widget_act_photo">Son fotoğrafı yazdır</string>
+    <string name="widget_act_photo_short">Fotoğraf</string>
+    <string name="widget_act_test">Test sayfası</string>
+    <string name="widget_act_scan">Tara</string>
+    <string name="widget_act_connect">Bağlan</string>
+    <string name="widget_act_open">Aç</string>
+    <string name="widget_no_printer">Yazıcı yok</string>
+    <string name="widget_no_printer_hint">Yazıcı yok — açmak için dokunun</string>
+    <string name="widget_not_connected">Bağlı değil</string>
+    <string name="widget_connected">Bağlı</string>
+    <string name="widget_stale">son bilinen</string>
+    <string name="widget_printing_job">Yazdırılıyor: %1$s</string>
+    <string name="widget_lowest_ink">en düşük mürekkep %1$d%%</string>
+    <string name="widget_ink_none">Mürekkep bilgisi yok</string>
+    <string name="widget_last_ok">✓ %1$s · %2$s</string>
+    <string name="widget_last_fail">✕ %1$s · %2$s</string>
+    <string name="widget_tile_printer_label">Yazıcı</string>
+    <string name="widget_tile_scan_label">Tara</string>
+    <string name="widget_dyn_open">%1$s aç</string>
+    <string name="widget_sc_scan_short">Tara</string>
+    <string name="widget_sc_scan_long">Belge tara</string>
+    <string name="widget_sc_test_short">Test sayfası</string>
+    <string name="widget_sc_test_long">Test sayfası yazdır</string>
+    <string name="widget_sc_photo_short">Son fotoğraf</string>
+    <string name="widget_sc_photo_long">Son fotoğrafı yazdır</string>
+    <string name="widget_sc_connect_short">Bağlan</string>
+    <string name="widget_sc_connect_long">Yazıcıya bağlan</string>
+    <string name="widget_photo_none">Fotoğraf bulunamadı — bir tane seçin</string>
+</resources>

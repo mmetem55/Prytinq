@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">Estado de la impresora</string>
+    <string name="widget_status_desc">Estado, niveles de tinta y acciones rápidas</string>
+    <string name="widget_actions_name">Acciones rápidas</string>
+    <string name="widget_actions_desc">Imprime, página de prueba, escaneo y conexión con un toque</string>
+    <string name="widget_act_photo">Imprimir última foto</string>
+    <string name="widget_act_photo_short">Foto</string>
+    <string name="widget_act_test">Página de prueba</string>
+    <string name="widget_act_scan">Escanear</string>
+    <string name="widget_act_connect">Conectar</string>
+    <string name="widget_act_open">Abrir</string>
+    <string name="widget_no_printer">Sin impresora</string>
+    <string name="widget_no_printer_hint">Sin impresora: toca para abrir</string>
+    <string name="widget_not_connected">No conectada</string>
+    <string name="widget_connected">Conectada</string>
+    <string name="widget_stale">último conocido</string>
+    <string name="widget_printing_job">Imprimiendo: %1$s</string>
+    <string name="widget_lowest_ink">tinta mínima %1$d%%</string>
+    <string name="widget_ink_none">Niveles de tinta no disponibles</string>
+    <string name="widget_tile_printer_label">Impresora</string>
+    <string name="widget_tile_scan_label">Escanear</string>
+    <string name="widget_dyn_open">Abrir %1$s</string>
+    <string name="widget_sc_scan_short">Escanear</string>
+    <string name="widget_sc_scan_long">Escanear un documento</string>
+    <string name="widget_sc_test_short">Página de prueba</string>
+    <string name="widget_sc_test_long">Imprimir una página de prueba</string>
+    <string name="widget_sc_photo_short">Última foto</string>
+    <string name="widget_sc_photo_long">Imprimir la última foto</string>
+    <string name="widget_photo_none">No se encontró ninguna foto: elige una</string>
+    <string name="widget_sc_connect_short">Conectar</string>
+    <string name="widget_sc_connect_long">Conectar la impresora</string>
+</resources>

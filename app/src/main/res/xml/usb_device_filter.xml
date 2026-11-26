@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from HPLIP models.dat + PPDs: every HP model with a USB id whose hpcups driver class is enabled. vendor 1008 = 0x03F0. -->
+<resources>
+    <usb-device vendor-id="1008" product-id="0" /><!-- HP Deskjet 1120cxi Printer -->
+    <usb-device vendor-id="1008" product-id="4" /><!-- HP Deskjet 895cse Printer -->
+    <usb-device vendor-id="1008" product-id="17" /><!-- HP Officejet g55 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="83" /><!-- HP DeskJet 2620 All-in-One -->
+    <usb-device vendor-id="1008" product-id="260" /><!-- HP Deskjet 880c Printer -->
+    <usb-device vendor-id="1008" product-id="273" /><!-- HP Officejet g55xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="340" /><!-- HP OfficeJet Pro 7740 Wide Format All-in-One -->
+    <usb-device vendor-id="1008" product-id="516" /><!-- HP Deskjet 815c Printer -->
+    <usb-device vendor-id="1008" product-id="529" /><!-- HP Officejet g85 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="530" /><!-- HP Deskjet 1220c Printer -->
+    <usb-device vendor-id="1008" product-id="772" /><!-- HP Deskjet 810c Printer -->
+    <usb-device vendor-id="1008" product-id="785" /><!-- HP Officejet g85xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="795" /><!-- HP DeskJet 2800 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="1028" /><!-- HP Deskjet 830c Printer -->
+    <usb-device vendor-id="1008" product-id="1041" /><!-- HP Officejet g95 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="1051" /><!-- HP DeskJet Ink Advantage 4900 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="1297" /><!-- HP Officejet k60 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="1307" /><!-- HP DeskJet 4200 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="1476" /><!-- HP DeskJet Ink Advantage ultra 5800 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="1540" /><!-- HP Deskjet 840c Printer -->
+    <usb-device vendor-id="1008" product-id="1553" /><!-- HP Officejet k60xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="1619" /><!-- HP DeskJet 3700 All-in-One -->
+    <usb-device vendor-id="1008" product-id="1728" /><!-- HP DeskJet 2900 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="1796" /><!-- HP Deskjet 825cvr Printer -->
+    <usb-device vendor-id="1008" product-id="1809" /><!-- HP Officejet k80 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="1875" /><!-- HP DeskJet 2200 All-in-One -->
+    <usb-device vendor-id="1008" product-id="1984" /><!-- HP DeskJet 4300 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="2052" /><!-- HP Deskjet 816 Printer -->
+    <usb-device vendor-id="1008" product-id="2065" /><!-- HP Officejet k80xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="2131" /><!-- HP ENVY 5000 All-in-One -->
+    <usb-device vendor-id="1008" product-id="2240" /><!-- HP DeskJet Ink Advantage ultra 5100 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="2308" /><!-- HP Deskjet 845c Printer -->
+    <usb-device vendor-id="1008" product-id="2388" /><!-- HP OfficeJet 5200 All-in-One -->
+    <usb-device vendor-id="1008" product-id="2644" /><!-- HP DeskJet Ink Advantage 5075 All-in-One -->
+    <usb-device vendor-id="1008" product-id="2834" /><!-- HP Deskjet 9650 Printer -->
+    <usb-device vendor-id="1008" product-id="2899" /><!-- HP DeskJet Ink Advantage 5275 All-in-One -->
+    <usb-device vendor-id="1008" product-id="3156" /><!-- HP OfficeJet Pro 6970 All-in-One -->
+    <usb-device vendor-id="1008" product-id="3188" /><!-- HP ENVY Inspire 7200e series -->
+    <usb-device vendor-id="1008" product-id="3412" /><!-- HP OfficeJet Pro 6960 All-in-One -->
+    <usb-device vendor-id="1008" product-id="3444" /><!-- HP ENVY Inspire 7900e series -->
+    <usb-device vendor-id="1008" product-id="3667" /><!-- HP AMP All-in-One -->
+    <usb-device vendor-id="1008" product-id="3668" /><!-- HP OfficeJet 6960 All-in-One -->
+    <usb-device vendor-id="1008" product-id="3857" /><!-- HP Officejet v40 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="3858" /><!-- HP Business Inkjet 1200dtn Printer -->
+    <usb-device vendor-id="1008" product-id="3923" /><!-- HP Smart Tank 350 -->
+    <usb-device vendor-id="1008" product-id="3924" /><!-- HP OfficeJet 6950 All-in-One -->
+    <usb-device vendor-id="1008" product-id="4098" /><!-- HP Photosmart 140 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="4100" /><!-- HP Deskjet 970cxi Printer -->
+    <usb-device vendor-id="1008" product-id="4113" /><!-- HP Officejet v40xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="4179" /><!-- HP Ink Tank 310 -->
+    <usb-device vendor-id="1008" product-id="4180" /><!-- HP ENVY Photo 7800 All-in-One -->
+    <usb-device vendor-id="1008" product-id="4354" /><!-- HP Photosmart 240 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="4356" /><!-- HP Deskjet 950c Printer -->
+    <usb-device vendor-id="1008" product-id="4436" /><!-- HP ENVY Photo 7100 All-in-One -->
+    <usb-device vendor-id="1008" product-id="4610" /><!-- HP Photosmart 320 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="4612" /><!-- HP Deskjet 930c Printer -->
+    <usb-device vendor-id="1008" product-id="4626" /><!-- HP Deskjet 9800 Printer -->
+    <usb-device vendor-id="1008" product-id="4691" /><!-- HP Smart Tank Wireless 450 -->
+    <usb-device vendor-id="1008" product-id="4692" /><!-- HP ENVY Photo 6200 All-in-One -->
+    <usb-device vendor-id="1008" product-id="4866" /><!-- HP Photosmart 370 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="4868" /><!-- HP Deskjet 955c Printer -->
+    <usb-device vendor-id="1008" product-id="4881" /><!-- HP Officejet v30 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="4882" /><!-- HP Deskjet 460c Mobile Printer -->
+    <usb-device vendor-id="1008" product-id="4947" /><!-- HP Ink Tank Wireless 410 -->
+    <usb-device vendor-id="1008" product-id="5124" /><!-- HP Deskjet 957c Printer -->
+    <usb-device vendor-id="1008" product-id="5137" /><!-- HP PSC 750 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="5138" /><!-- HP Deskjet 1280 Printer -->
+    <usb-device vendor-id="1008" product-id="5203" /><!-- HP Ink Tank 115 -->
+    <usb-device vendor-id="1008" product-id="5378" /><!-- HP Photosmart 420 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="5380" /><!-- HP Deskjet 920c Printer -->
+    <usb-device vendor-id="1008" product-id="5393" /><!-- HP PSC 750xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="5394" /><!-- HP Officejet Pro K850 Printer -->
+    <usb-device vendor-id="1008" product-id="5634" /><!-- HP Photosmart 330 Series Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="5636" /><!-- HP Deskjet 940cvr Printer -->
+    <usb-device vendor-id="1008" product-id="5649" /><!-- HP PSC 780 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="5716" /><!-- HP OfficeJet Pro 7720 Wide Format All-in-One -->
+    <usb-device vendor-id="1008" product-id="5890" /><!-- HP Photosmart 385 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="5892" /><!-- HP Deskjet 948c Printer -->
+    <usb-device vendor-id="1008" product-id="5905" /><!-- HP PSC 780xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="5906" /><!-- Business Inkjet 1000 Printer -->
+    <usb-device vendor-id="1008" product-id="5972" /><!-- HP OfficeJet Pro 7730 Wide Format All-in-One -->
+    <usb-device vendor-id="1008" product-id="6146" /><!-- HP Photosmart 470 Series Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="6148" /><!-- HP Deskjet 916c Printer -->
+    <usb-device vendor-id="1008" product-id="6161" /><!-- HP PSC 720 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="6162" /><!-- HP Officejet Pro K550dtwn Printer -->
+    <usb-device vendor-id="1008" product-id="6227" /><!-- HP DeskJet 2700 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="6402" /><!-- HP Photosmart A430 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="6404" /><!-- HP Deskjet 3820 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="6417" /><!-- HP Officejet v45 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="6483" /><!-- HP DeskJet Plus 4100 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="6484" /><!-- HP Smart Tank 510 -->
+    <usb-device vendor-id="1008" product-id="6658" /><!-- HP Photosmart A510 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="6660" /><!-- HP Deskjet 3816 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="6739" /><!-- HP DeskJet Ink Advantage 4100 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="6740" /><!-- HP Smart Tank Plus 550 -->
+    <usb-device vendor-id="1008" product-id="6914" /><!-- HP Photosmart A610 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="6916" /><!-- HP Deskjet 3810 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="6996" /><!-- HP Smart Tank 610 -->
+    <usb-device vendor-id="1008" product-id="7170" /><!-- HP Photosmart A712 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="7172" /><!-- HP Deskjet 3819 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="7252" /><!-- HP Smart Tank Plus 650 -->
+    <usb-device vendor-id="1008" product-id="7426" /><!-- HP Photosmart A310 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="7682" /><!-- HP Photosmart A320 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="7697" /><!-- HP PSC 950 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="7938" /><!-- HP Photosmart A440 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="7940" /><!-- HP Deskjet D4360 Printer -->
+    <usb-device vendor-id="1008" product-id="7953" /><!-- HP PSC 920 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="7954" /><!-- HP Officejet Pro K5300 Printer -->
+    <usb-device vendor-id="1008" product-id="8194" /><!-- HP Photosmart 7345 Printer -->
+    <usb-device vendor-id="1008" product-id="8196" /><!-- HP Deskjet 640c Lite Printer -->
+    <usb-device vendor-id="1008" product-id="8210" /><!-- HP Officejet Pro K5400dn Printer -->
+    <usb-device vendor-id="1008" product-id="8452" /><!-- HP Deskjet 630c Printer -->
+    <usb-device vendor-id="1008" product-id="8466" /><!-- HP Officejet Pro L7500 Series All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="8532" /><!-- HP ENVY Pro 6400 series -->
+    <usb-device vendor-id="1008" product-id="8722" /><!-- HP Officejet Pro L7600 Series All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="8788" /><!-- HP DeskJet Plus 6400 series -->
+    <usb-device vendor-id="1008" product-id="8964" /><!-- HP Deskjet 656c Printer -->
+    <usb-device vendor-id="1008" product-id="8977" /><!-- HP Officejet d125xi All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="8978" /><!-- HP Officejet Pro L7700 Series All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="9220" /><!-- HP Deskjet F2210 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="9233" /><!-- HP Officejet 5100 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="9300" /><!-- HP OfficeJet Pro All-in-One 9010 -->
+    <usb-device vendor-id="1008" product-id="9476" /><!-- HP Deskjet D2530 Printer -->
+    <usb-device vendor-id="1008" product-id="9490" /><!-- HP Officejet Pro L7300 Series All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="9730" /><!-- HP Photosmart A522xi Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="9745" /><!-- HP Officejet 7100 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="9746" /><!-- HP Officejet K7100 Printer -->
+    <usb-device vendor-id="1008" product-id="9986" /><!-- HP Photosmart A620 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="10002" /><!-- HP Officejet Pro K8600 Color Printer -->
+    <usb-device vendor-id="1008" product-id="10068" /><!-- HP OfficeJet Pro 8020 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="10244" /><!-- HP Deskjet D730 Printer -->
+    <usb-device vendor-id="1008" product-id="10257" /><!-- HP PSC 2105 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="10258" /><!-- HP Officejet H470 Mobile Printer -->
+    <usb-device vendor-id="1008" product-id="10498" /><!-- HP Photosmart A826 Home Photo Center -->
+    <usb-device vendor-id="1008" product-id="10500" /><!-- HP Deskjet F735 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="10513" /><!-- HP PSC 2200 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="10769" /><!-- HP PSC 2150 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="10770" /><!-- HP Officejet J4524 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="10836" /><!-- HP Smart Tank 530 series -->
+    <usb-device vendor-id="1008" product-id="11025" /><!-- HP PSC 2170 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="11026" /><!-- HP Officejet J4660 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="11092" /><!-- HP Smart Tank 500 series -->
+    <usb-device vendor-id="1008" product-id="11282" /><!-- HP Officejet J4680c All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="11537" /><!-- HP Officejet 6105 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="11604" /><!-- HP Smart Tank Plus 570 series -->
+    <usb-device vendor-id="1008" product-id="11793" /><!-- HP PSC 1000 Series -->
+    <usb-device vendor-id="1008" product-id="11794" /><!-- HP Officejet 4500 G510n-z All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="12049" /><!-- HP PSC 1200 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="12292" /><!-- HP Deskjet 980cxi Printer -->
+    <usb-device vendor-id="1008" product-id="12305" /><!-- HP PSC 1110 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="12306" /><!-- HP Officejet J5505 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="12548" /><!-- HP Deskjet 960cse Printer -->
+    <usb-device vendor-id="1008" product-id="12561" /><!-- HP OfficeJet 4100 Series All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="12562" /><!-- HP Officejet J3508 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="12802" /><!-- HP Photosmart 1215 Printer -->
+    <usb-device vendor-id="1008" product-id="13058" /><!-- HP Photosmart 1218 Printer -->
+    <usb-device vendor-id="1008" product-id="13060" /><!-- HP Deskjet 990cxi Printer -->
+    <usb-device vendor-id="1008" product-id="13074" /><!-- HP Officejet J6405 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="13314" /><!-- HP Photosmart 1115 Printer -->
+    <usb-device vendor-id="1008" product-id="13316" /><!-- HP Deskjet 6120 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="13330" /><!-- HP Officejet Pro L7480 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="13396" /><!-- HP ENVY 6000 series -->
+    <usb-device vendor-id="1008" product-id="13570" /><!-- HP Photosmart 230 Printer -->
+    <usb-device vendor-id="1008" product-id="13585" /><!-- HP PSC 2300 Series All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="13652" /><!-- HP DeskJet Plus 6000 series -->
+    <usb-device vendor-id="1008" product-id="13826" /><!-- HP Photosmart 1315 Printer -->
+    <usb-device vendor-id="1008" product-id="13841" /><!-- HP PSC 2405 Photosmart All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="13842" /><!-- HP Officejet Pro 8000 Printer - A809a -->
+    <usb-device vendor-id="1008" product-id="13908" /><!-- HP DeskJet 2300 All-in-One -->
+    <usb-device vendor-id="1008" product-id="14097" /><!-- HP PSC 2500 Photosmart All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="14164" /><!-- HP DeskJet 1200 -->
+    <usb-device vendor-id="1008" product-id="14338" /><!-- HP Photosmart 100 Printer -->
+    <usb-device vendor-id="1008" product-id="14354" /><!-- HP Officejet Pro 8500 All-in-One Printer - A909a -->
+    <usb-device vendor-id="1008" product-id="14420" /><!-- HP Smart Tank 790 -->
+    <usb-device vendor-id="1008" product-id="14594" /><!-- HP Photosmart 130 Printer -->
+    <usb-device vendor-id="1008" product-id="14610" /><!-- HP Officejet Pro 8500 Wireless All-in-One Printer - A909g -->
+    <usb-device vendor-id="1008" product-id="14676" /><!-- HP Smart Tank 750 -->
+    <usb-device vendor-id="1008" product-id="14865" /><!-- HP Officejet 5505 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="14932" /><!-- HP Smart Tank Plus 710-720 -->
+    <usb-device vendor-id="1008" product-id="15121" /><!-- HP PSC 1300 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="15188" /><!-- HP Smart Tank Plus 660-670 -->
+    <usb-device vendor-id="1008" product-id="15377" /><!-- HP PSC 1358 series -->
+    <usb-device vendor-id="1008" product-id="15444" /><!-- HP Smart Tank 7600 -->
+    <usb-device vendor-id="1008" product-id="15633" /><!-- HP Officejet 4200 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="15700" /><!-- HP Smart Tank 790 -->
+    <usb-device vendor-id="1008" product-id="15874" /><!-- HP Photosmart 7550 Printer -->
+    <usb-device vendor-id="1008" product-id="15956" /><!-- HP Smart Tank Plus 7000 -->
+    <usb-device vendor-id="1008" product-id="16145" /><!-- HP PSC 1310 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="16212" /><!-- HP Smart Tank Plus 6000 -->
+    <usb-device vendor-id="1008" product-id="16388" /><!-- HP Color Inkjet cp1160 Printer -->
+    <usb-device vendor-id="1008" product-id="16402" /><!-- HP Officejet Pro 8500 Premier All-in-One Printer - A909n -->
+    <usb-device vendor-id="1008" product-id="16468" /><!-- HP ENVY 6400 series -->
+    <usb-device vendor-id="1008" product-id="16657" /><!-- HP Officejet 7205 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="16913" /><!-- HP Officejet 7310 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="16914" /><!-- HP Officejet 6000 Printer - E609a -->
+    <usb-device vendor-id="1008" product-id="17169" /><!-- HP Officejet 7408 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="17170" /><!-- HP Officejet 6000 Wireless Printer - E609n -->
+    <usb-device vendor-id="1008" product-id="17426" /><!-- HP Officejet 6500 All-in-One Printer - E709a -->
+    <usb-device vendor-id="1008" product-id="17681" /><!-- HP Photosmart 2605 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="17682" /><!-- HP Officejet 6500 Wireless All-in-One Printer - E709n -->
+    <usb-device vendor-id="1008" product-id="17937" /><!-- HP Photosmart 2710 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="17938" /><!-- HP Officejet 7000 E809 series -->
+    <usb-device vendor-id="1008" product-id="18194" /><!-- HP Officejet 4500 Desktop All-in-One Printer - G510a -->
+    <usb-device vendor-id="1008" product-id="18449" /><!-- HP PSC 1600 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="18450" /><!-- HP Officejet 7500 E910 -->
+    <usb-device vendor-id="1008" product-id="18705" /><!-- HP PSC 2350 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="18706" /><!-- HP Officejet 100 Mobile L411 -->
+    <usb-device vendor-id="1008" product-id="19217" /><!-- HP Officejet 6200 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="19473" /><!-- HP PSC 1508 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="19729" /><!-- HP PSC 1401 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="19985" /><!-- HP Photosmart 2570 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="20241" /><!-- HP Officejet 5600 Series All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="20484" /><!-- HP Deskjet 995c Printer -->
+    <usb-device vendor-id="1008" product-id="20497" /><!-- HP Photosmart 3108 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="20753" /><!-- HP Photosmart 3207 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="21009" /><!-- HP Photosmart 3308 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="21265" /><!-- HP Officejet 6301 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="21266" /><!-- HP OfficeJet Pro 8500A Plus e-AiO Printer - A910g -->
+    <usb-device vendor-id="1008" product-id="21521" /><!-- HP Officejet 4308 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="21522" /><!-- HP Officejet 6500 E710n-z -->
+    <usb-device vendor-id="1008" product-id="21777" /><!-- HP Deskjet F310 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="21778" /><!-- HP Officejet 6500 E710 -->
+    <usb-device vendor-id="1008" product-id="22033" /><!-- HP Photosmart C3110 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="22289" /><!-- HP Photosmart C4110 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="22290" /><!-- HP Officejet 4500 All-in-One Printer - K710 -->
+    <usb-device vendor-id="1008" product-id="22545" /><!-- HP Photosmart C5140 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="22546" /><!-- HP OfficeJet 4610 All-in-One Printer Series -->
+    <usb-device vendor-id="1008" product-id="22801" /><!-- HP Photosmart C6150 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="22802" /><!-- HP OfficeJet Pro 8600 e-AiO N911a -->
+    <usb-device vendor-id="1008" product-id="23057" /><!-- HP Photosmart C7150 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="23313" /><!-- HP Officejet J5725 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="23314" /><!-- HP OfficeJet Pro 8100 ePrinter-N811a -->
+    <usb-device vendor-id="1008" product-id="23569" /><!-- HP Photosmart C4205 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="23570" /><!-- HP Officejet 6700 Premium e-All-in-One Printer-H711n -->
+    <usb-device vendor-id="1008" product-id="23825" /><!-- HP Photosmart C5240 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="23826" /><!-- HP Officejet 6600 e-All-in-One Printer - H711a -->
+    <usb-device vendor-id="1008" product-id="24081" /><!-- HP Photosmart D7460 Printer -->
+    <usb-device vendor-id="1008" product-id="24082" /><!-- HP OfficeJet 6100 ePrinter H611a -->
+    <usb-device vendor-id="1008" product-id="24580" /><!-- HP Deskjet 5550 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="24594" /><!-- HP Officejet 7110 Wide Format ePrinter -->
+    <usb-device vendor-id="1008" product-id="24836" /><!-- HP Deskjet 5650 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="25617" /><!-- HP Photosmart C8150 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="25618" /><!-- HP OfficeJet 4620 e-All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="25873" /><!-- HP Photosmart C7250 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="25874" /><!-- HP Deskjet Ink Advantage 4610 All-in-One Printer Series -->
+    <usb-device vendor-id="1008" product-id="26129" /><!-- HP Photosmart C4380 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="26130" /><!-- HP Deskjet Ink Advantage 4620 e-All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="26385" /><!-- HP Photosmart C4340 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="26641" /><!-- HP Photosmart D5345 Printer -->
+    <usb-device vendor-id="1008" product-id="26642" /><!-- HP Officejet Pro 3610 Black and White e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="26897" /><!-- HP Photosmart D7245 Printer -->
+    <usb-device vendor-id="1008" product-id="27153" /><!-- HP Photosmart C6240 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="27409" /><!-- HP Photosmart C4540 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="27665" /><!-- HP Photosmart C4410 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="27921" /><!-- HP Photosmart D5460 Printer -->
+    <usb-device vendor-id="1008" product-id="27922" /><!-- HP Officejet Pro 3620 Black and White e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="28178" /><!-- HP Officejet 7510 Wide Format e-All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="28433" /><!-- HP Photosmart D7560 Printer -->
+    <usb-device vendor-id="1008" product-id="28676" /><!-- HP Deskjet 3320v Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="28689" /><!-- HP Photosmart C6324 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="28932" /><!-- HP Deskjet 3420 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="28945" /><!-- HP Photosmart C5370 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="29188" /><!-- HP Deskjet 3650 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="29201" /><!-- HP Photosmart C5540 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="29202" /><!-- HP OfficeJet Pro 6830 e-All-in-one -->
+    <usb-device vendor-id="1008" product-id="29457" /><!-- HP Photosmart Premium Fax All-in-One Printer - C309a -->
+    <usb-device vendor-id="1008" product-id="29458" /><!-- HP OfficeJet Pro 6230 ePrinter -->
+    <usb-device vendor-id="1008" product-id="29700" /><!-- HP Deskjet 3740 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="29707" /><!-- HP DeskJet Ink Advantage Ultra 4800 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="29713" /><!-- HP Photosmart C4640 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="29714" /><!-- HP OfficeJet 6800 e-All-in-one -->
+    <usb-device vendor-id="1008" product-id="29956" /><!-- HP Deskjet 3843 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="29969" /><!-- HP Photosmart C4740 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="30212" /><!-- HP Deskjet 3900 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="30225" /><!-- HP Deskjet F2410 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="30468" /><!-- HP Deskjet D4145 Printer -->
+    <usb-device vendor-id="1008" product-id="30481" /><!-- HP Deskjet F4440 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="30724" /><!-- HP Deskjet D1311 Printer -->
+    <usb-device vendor-id="1008" product-id="30737" /><!-- HP Deskjet Ink Advantage K209a All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="30980" /><!-- HP Deskjet D1415 Printer -->
+    <usb-device vendor-id="1008" product-id="31236" /><!-- HP Deskjet D2430 Printer -->
+    <usb-device vendor-id="1008" product-id="31249" /><!-- HP Photosmart B109A series -->
+    <usb-device vendor-id="1008" product-id="31492" /><!-- HP Deskjet D4245 Printer -->
+    <usb-device vendor-id="1008" product-id="31505" /><!-- HP Photosmart Wireless All-in-One Printer - B109n -->
+    <usb-device vendor-id="1008" product-id="31748" /><!-- HP Deskjet 1100c Printer -->
+    <usb-device vendor-id="1008" product-id="31761" /><!-- HP Photosmart Premium Fax All-in-One Printer series -C309a -->
+    <usb-device vendor-id="1008" product-id="32004" /><!-- HP Deskjet F2110 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="32017" /><!-- HP Photosmart Premium All-in-One Printer series - C309g -->
+    <usb-device vendor-id="1008" product-id="32260" /><!-- HP Deskjet F4135 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="32273" /><!-- HP Photosmart Plus All-in-One Printer - B209a -->
+    <usb-device vendor-id="1008" product-id="32529" /><!-- HP Deskjet D1620 Printer -->
+    <usb-device vendor-id="1008" product-id="32785" /><!-- HP Deskjet D2660 Printer -->
+    <usb-device vendor-id="1008" product-id="33028" /><!-- HP Deskjet 5700 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="33284" /><!-- HP Deskjet 6500 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="33297" /><!-- HP Deskjet D5545 Printer -->
+    <usb-device vendor-id="1008" product-id="33553" /><!-- HP Deskjet Ink Advantage K109a Printer -->
+    <usb-device vendor-id="1008" product-id="33796" /><!-- HP Deskjet 6800 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="34052" /><!-- HP Deskjet 6600 Series Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="34308" /><!-- HP Deskjet 5420v Photo Printer -->
+    <usb-device vendor-id="1008" product-id="34564" /><!-- HP Deskjet 5938 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="34577" /><!-- HP Deskjet 2050 J510 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="34820" /><!-- HP Deskjet 6980xi Printer -->
+    <usb-device vendor-id="1008" product-id="34833" /><!-- HP Deskjet 1000 J110 Series -->
+    <usb-device vendor-id="1008" product-id="35076" /><!-- HP Deskjet 694c Printer -->
+    <usb-device vendor-id="1008" product-id="35089" /><!-- HP Deskjet 1050 J410 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="35345" /><!-- HP Photosmart Wireless All-in-One Printer - B110 -->
+    <usb-device vendor-id="1008" product-id="35857" /><!-- HP Deskjet F4500 All-in-One Printer Series -->
+    <usb-device vendor-id="1008" product-id="36113" /><!-- HP Photosmart D110 Series Printer -->
+    <usb-device vendor-id="1008" product-id="36369" /><!-- HP Photosmart Plus B210 series -->
+    <usb-device vendor-id="1008" product-id="36881" /><!-- HP PhotoSmart eStn C510 Series -->
+    <usb-device vendor-id="1008" product-id="37649" /><!-- HP Deskjet 3050 J610 series -->
+    <usb-device vendor-id="1008" product-id="37905" /><!-- HP Deskjet 2000 J210 series -->
+    <usb-device vendor-id="1008" product-id="38161" /><!-- HP Deskjet 3000 j310 series -->
+    <usb-device vendor-id="1008" product-id="38417" /><!-- HP Photosmart Prem C410 series -->
+    <usb-device vendor-id="1008" product-id="38673" /><!-- HP Photosmart All-in-One Printer - B010 -->
+    <usb-device vendor-id="1008" product-id="39185" /><!-- HP Envy 100 D410 series -->
+    <usb-device vendor-id="1008" product-id="39441" /><!-- HP Deskjet Ink Adv 2060 K110 -->
+    <usb-device vendor-id="1008" product-id="39697" /><!-- HP Deskjet Ink Adv 2010 K010 -->
+    <usb-device vendor-id="1008" product-id="39953" /><!-- HP Officejet 4000 K210 Printer -->
+    <usb-device vendor-id="1008" product-id="40209" /><!-- HP Officejet 4400 K410 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="40465" /><!-- HP Photosmart Ink Adv K510 -->
+    <usb-device vendor-id="1008" product-id="40964" /><!-- HP Deskjet 5800 Color Inkjet Printer -->
+    <usb-device vendor-id="1008" product-id="40977" /><!-- HP Deskjet 3050A J611 series -->
+    <usb-device vendor-id="1008" product-id="41233" /><!-- HP Photosmart 5510 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="41489" /><!-- HP Deskjet 3070 B611 series -->
+    <usb-device vendor-id="1008" product-id="42252" /><!-- HP ENVY photo 7200 series -->
+    <usb-device vendor-id="1008" product-id="42253" /><!-- HP ENVY photo 7900 series -->
+    <usb-device vendor-id="1008" product-id="42257" /><!-- HP Photosmart 6510 e-All-in-one -->
+    <usb-device vendor-id="1008" product-id="42513" /><!-- HP Photosmart 7510 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="42769" /><!-- HP Envy 110 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="44049" /><!-- HP Deskjet Ink Advantage 2510 All-in-One -->
+    <usb-device vendor-id="1008" product-id="44305" /><!-- HP Deskjet Ink Advantage 3515 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="44817" /><!-- HP Photsmart 6520 e All-in-One -->
+    <usb-device vendor-id="1008" product-id="45058" /><!-- HP Photosmart 7260 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="45073" /><!-- HP Deskjet 3520 e-All-in-One Series -->
+    <usb-device vendor-id="1008" product-id="45329" /><!-- HP Photosmart 5520 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="45570" /><!-- HP Photosmart 7655 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="46082" /><!-- HP Photosmart 7755 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="46097" /><!-- HP Photosmart 5510d e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="46353" /><!-- HP Deskjet 1010 Printer -->
+    <usb-device vendor-id="1008" product-id="46594" /><!-- HP Photosmart 7960 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="46609" /><!-- HP Deskjet Ink Advantage 5525 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="47106" /><!-- HP Photosmart 7450 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="47377" /><!-- HP Deskjet Ink Advantage 2020HC Printer -->
+    <usb-device vendor-id="1008" product-id="47618" /><!-- HP Photosmart 8150 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="47633" /><!-- HP Deskjet Ink Advantage 6525 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="47874" /><!-- HP Photosmart 8450gp Photo Printer -->
+    <usb-device vendor-id="1008" product-id="47889" /><!-- HP Envy 120 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="48130" /><!-- HP Photosmart 8750 Professional Photo Printer -->
+    <usb-device vendor-id="1008" product-id="48145" /><!-- HP Photosmart 7520 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="48642" /><!-- HP Photosmart Pro B8330 Printer -->
+    <usb-device vendor-id="1008" product-id="48657" /><!-- HP Deskjet Ink Advantage 2520HC All-in-One -->
+    <usb-device vendor-id="1008" product-id="49154" /><!-- HP Photosmart 7830 Printer -->
+    <usb-device vendor-id="1008" product-id="49410" /><!-- HP Photosmart 8030 Printer -->
+    <usb-device vendor-id="1008" product-id="49425" /><!-- HP Deskjet 1510 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="49666" /><!-- HP Photosmart 8230 Printer -->
+    <usb-device vendor-id="1008" product-id="49681" /><!-- HP Deskjet 2540 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="49922" /><!-- HP Deskjet D2320 Printer -->
+    <usb-device vendor-id="1008" product-id="49937" /><!-- HP ENVY 5530 e-All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="50178" /><!-- HP Photosmart D5145 Printer -->
+    <usb-device vendor-id="1008" product-id="50193" /><!-- HP DeskJet Ink Advantage 4515 e-All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="50434" /><!-- HP Photosmart D6160 Printer -->
+    <usb-device vendor-id="1008" product-id="50449" /><!-- HP Envy 4500 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="50690" /><!-- HP Photosmart D7145 Printer -->
+    <usb-device vendor-id="1008" product-id="50705" /><!-- HP Officejet 4630 e-All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="50946" /><!-- HP Photosmart D7345 Printer -->
+    <usb-device vendor-id="1008" product-id="50961" /><!-- HP Deskjet Ink Advantage 3540 e-All-in-One Printer Series -->
+    <usb-device vendor-id="1008" product-id="51202" /><!-- HP Photosmart D5060 Printer -->
+    <usb-device vendor-id="1008" product-id="51217" /><!-- HP Deskjet Ink Advantage 4640 e-All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="51473" /><!-- HP Officejet 2620 All-in-One -->
+    <usb-device vendor-id="1008" product-id="51729" /><!-- HP Deskjet Ink Advantage 2645 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="52241" /><!-- HP Envy 5640 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="52497" /><!-- HP Officejet 5740 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="52753" /><!-- HP DeskJet Ink Advantage 5570 All-in-One -->
+    <usb-device vendor-id="1008" product-id="53250" /><!-- HP Photosmart Pro B8850 Printer -->
+    <usb-device vendor-id="1008" product-id="53265" /><!-- HP Envy 8000 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="53506" /><!-- HP Photosmart B8550 Photo Printer -->
+    <usb-device vendor-id="1008" product-id="55057" /><!-- HP ENVY 4520 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="55313" /><!-- HP DeskJet Ink Advantage 4530 All-in-One -->
+    <usb-device vendor-id="1008" product-id="55569" /><!-- HP OfficeJet 4650 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="55825" /><!-- HP DeskJet Ink Advantage 4670 All-in-One -->
+    <usb-device vendor-id="1008" product-id="56081" /><!-- HP DeskJet Ink Advantage 5640 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="56337" /><!-- HP Envy 7640 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="56849" /><!-- HP OfficeJet 8040 e-All-in-One -->
+    <usb-device vendor-id="1008" product-id="57105" /><!-- HP Deskjet 1110 Printer -->
+    <usb-device vendor-id="1008" product-id="57617" /><!-- HP DeskJet 2130 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="57873" /><!-- HP DeskJet Ink Advantage Ultra 4720 All-in-One Printer series -->
+    <usb-device vendor-id="1008" product-id="58129" /><!-- HP DeskJet 3630 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="58641" /><!-- HP OfficeJet 3830 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="58897" /><!-- HP DeskJet Ink Advantage 3830 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="59153" /><!-- HP OfficeJet 200 Mobile Printer -->
+    <usb-device vendor-id="1008" product-id="59409" /><!-- HP Envy 4510 All-in-One -->
+    <usb-device vendor-id="1008" product-id="59665" /><!-- HP OfficeJet 250 Mobile All-in-One -->
+    <usb-device vendor-id="1008" product-id="60689" /><!-- HP DeskJet GT 5810 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="60945" /><!-- HP DeskJet GT 5820 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="62737" /><!-- HP DeskJet Ink Advantage Ultra 5738 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="11010" /><!-- HP Photosmart A532 Compact Photo Printer -->
+    <usb-device vendor-id="1008" product-id="11266" /><!-- HP Photosmart A636 Compact Photo Printer -->
+    <!-- HP PostScript printers (hpps models) -->
+    <usb-device vendor-id="1008" product-id="373" /><!-- HP Color LaserJet Enterprise Flow MFP 6800zf -->
+    <usb-device vendor-id="1008" product-id="420" /><!-- HP LaserJet Enterprise 6500dn -->
+    <usb-device vendor-id="1008" product-id="535" /><!-- HP LaserJet 2200 Series Printer -->
+    <usb-device vendor-id="1008" product-id="628" /><!-- HP LaserJet Pro 4001ne -->
+    <usb-device vendor-id="1008" product-id="629" /><!-- HP Color LaserJet Enterprise MFP X677 -->
+    <usb-device vendor-id="1008" product-id="676" /><!-- HP LaserJet Enterprise 6501dn -->
+    <usb-device vendor-id="1008" product-id="791" /><!-- HP LaserJet 1200 Printer -->
+    <usb-device vendor-id="1008" product-id="884" /><!-- HP LaserJet Pro MFP 4101dwe -->
+    <usb-device vendor-id="1008" product-id="885" /><!-- HP Color LaserJet Enterprise 5700dn -->
+    <usb-device vendor-id="1008" product-id="932" /><!-- HP LaserJet Enetrprise x60257dn -->
+    <usb-device vendor-id="1008" product-id="1042" /><!-- HP Business Inkjet 2600 Printer -->
+    <usb-device vendor-id="1008" product-id="1047" /><!-- HP LaserJet 1220 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="1141" /><!-- HP Color LaserJet Enterprise Flow MFP 5800zf -->
+    <usb-device vendor-id="1008" product-id="1186" /><!-- HP LaserJet Pro 4006dn printer -->
+    <usb-device vendor-id="1008" product-id="1188" /><!-- HP LaserJet Enterprise x60357dn -->
+    <usb-device vendor-id="1008" product-id="1442" /><!-- HP LaserJet Pro MFP 4112dw printer -->
+    <usb-device vendor-id="1008" product-id="1444" /><!-- HP LaserJet Enterprise flow MFP 6600zfw -->
+    <usb-device vendor-id="1008" product-id="1554" /><!-- HP Business Inkjet 3000 Printer -->
+    <usb-device vendor-id="1008" product-id="1653" /><!-- HP Color LaserJet Enterprise MFP X57945 -->
+    <usb-device vendor-id="1008" product-id="1698" /><!-- HP Color LaserJet Managed MFP E87770 -->
+    <usb-device vendor-id="1008" product-id="1700" /><!-- HP LaserJet Enterprise flow MFP x62757zs -->
+    <usb-device vendor-id="1008" product-id="1812" /><!-- HP Designjet 4000ps -->
+    <usb-device vendor-id="1008" product-id="1815" /><!-- HP Color LaserJet 2500 Printer -->
+    <usb-device vendor-id="1008" product-id="1907" /><!-- HP Color LaserJet Enterprise Flow MFP M578c -->
+    <usb-device vendor-id="1008" product-id="1954" /><!-- HP LaserJet Managed MFP E82670 -->
+    <usb-device vendor-id="1008" product-id="2066" /><!-- HP Business Inkjet 2300 Printer -->
+    <usb-device vendor-id="1008" product-id="2071" /><!-- HP LaserJet 3300 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="2163" /><!-- HP Color LaserJet Enterprise M554dn -->
+    <usb-device vendor-id="1008" product-id="2210" /><!-- HP LaserJet Enterprise 8501dn -->
+    <usb-device vendor-id="1008" product-id="2211" /><!-- HP LaserJet Enterprise 5501dn -->
+    <usb-device vendor-id="1008" product-id="2467" /><!-- HP LaserJet Enterprise 5502dn -->
+    <usb-device vendor-id="1008" product-id="2583" /><!-- HP Color LaserJet 3700 Printer -->
+    <usb-device vendor-id="1008" product-id="2674" /><!-- HP Color LaserJet Pro MFP 4301dw -->
+    <usb-device vendor-id="1008" product-id="2723" /><!-- HP LaserJet Enterprise x50352dn -->
+    <usb-device vendor-id="1008" product-id="2836" /><!-- HP Designjet z6100ps 42in Photo -->
+    <usb-device vendor-id="1008" product-id="2839" /><!-- HP LaserJet 2300 Series Printer -->
+    <usb-device vendor-id="1008" product-id="2979" /><!-- HP LaserJet Enterprise x50452dn -->
+    <usb-device vendor-id="1008" product-id="3235" /><!-- HP LaserJet Enterprise MFP 5601dn -->
+    <usb-device vendor-id="1008" product-id="3348" /><!-- HP Designjet T1100 24-in Postscript Printer -->
+    <usb-device vendor-id="1008" product-id="3491" /><!-- HP LaserJet Enterprise flow MFP 5602 -->
+    <usb-device vendor-id="1008" product-id="3698" /><!-- HP Color LaserJet Pro SFP 4201dn -->
+    <usb-device vendor-id="1008" product-id="3700" /><!-- HP Color LaserJet Enterprise 6700dn -->
+    <usb-device vendor-id="1008" product-id="3747" /><!-- HP LaserJet Enterprise MFP x52952dn -->
+    <usb-device vendor-id="1008" product-id="3860" /><!-- HP Designjet T1300 Postscript -->
+    <usb-device vendor-id="1008" product-id="3956" /><!-- HP Color LaserJet Enterprise X654dn -->
+    <usb-device vendor-id="1008" product-id="4003" /><!-- HP LaserJet Enterprise flow MFP x53052 -->
+    <usb-device vendor-id="1008" product-id="4116" /><!-- HP Designjet t7100PS -->
+    <usb-device vendor-id="1008" product-id="4119" /><!-- HP LaserJet 1300 Printer -->
+    <usb-device vendor-id="1008" product-id="4370" /><!-- HP Business Inkjet 2800 Printer -->
+    <usb-device vendor-id="1008" product-id="4375" /><!-- HP LaserJet 1300n Printer -->
+    <usb-device vendor-id="1008" product-id="5418" /><!-- HP LaserJet 400 M401dne -->
+    <usb-device vendor-id="1008" product-id="5655" /><!-- HP LaserJet 3015 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="6423" /><!-- HP LaserJet 3380 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="6679" /><!-- HP Color LaserJet 4650 Printer -->
+    <usb-device vendor-id="1008" product-id="6698" /><!-- HP Color LaserJet Enterprise M651dn Printer -->
+    <usb-device vendor-id="1008" product-id="6939" /><!-- HP Color LaserJet Enterprise Flow MFP X58045z -->
+    <usb-device vendor-id="1008" product-id="6954" /><!-- HP Color LaserJet Enterprise Multifunction M680dn Printer -->
+    <usb-device vendor-id="1008" product-id="7191" /><!-- HP Color LaserJet 2550L Printer -->
+    <usb-device vendor-id="1008" product-id="7210" /><!-- HP Color LaserJet Enterprise M855 Printer series -->
+    <usb-device vendor-id="1008" product-id="7447" /><!-- HP LaserJet 1320 Printer -->
+    <usb-device vendor-id="1008" product-id="7466" /><!-- HP Color LaserJet Enterprise flow M880 Multifunction Printer series -->
+    <usb-device vendor-id="1008" product-id="7722" /><!-- HP LaserJet Enterprise flow M830z Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="7959" /><!-- HP Color LaserJet 5550n Printer -->
+    <usb-device vendor-id="1008" product-id="7978" /><!-- HP LaserJet Enterprise M806 Printer Series -->
+    <usb-device vendor-id="1008" product-id="8215" /><!-- HP LaserJet 9040 Printer -->
+    <usb-device vendor-id="1008" product-id="8471" /><!-- HP LaserJet 9050 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="8727" /><!-- HP Color LaserJet 9500n Printer -->
+    <usb-device vendor-id="1008" product-id="8983" /><!-- HP LaserJet 4350 Printer -->
+    <usb-device vendor-id="1008" product-id="9239" /><!-- HP LaserJet 4250 Printer -->
+    <usb-device vendor-id="1008" product-id="9495" /><!-- HP LaserJet 2410 Printer -->
+    <usb-device vendor-id="1008" product-id="9751" /><!-- HP Color LaserJet 2800 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="10282" /><!-- HP LaserJet Enterprise MFP M630dn -->
+    <usb-device vendor-id="1008" product-id="10519" /><!-- HP LaserJet 2420 Printer -->
+    <usb-device vendor-id="1008" product-id="10775" /><!-- HP LaserJet 2430t Printer -->
+    <usb-device vendor-id="1008" product-id="11050" /><!-- HP Officejet Enterprise Color X585dn Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="12055" /><!-- HP Color LaserJet 2605 Printer -->
+    <usb-device vendor-id="1008" product-id="12567" /><!-- HP Color LaserJet 2605dn Printer -->
+    <usb-device vendor-id="1008" product-id="12823" /><!-- HP LaserJet 3050 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="13079" /><!-- HP LaserJet 3052 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="13591" /><!-- HP LaserJet 3390 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="13610" /><!-- HP Officejet Enterprise Color X555dn Printer -->
+    <usb-device vendor-id="1008" product-id="13847" /><!-- HP Color LaserJet 2605dtn Printer -->
+    <usb-device vendor-id="1008" product-id="14103" /><!-- HP Color LaserJet 2700 Printer -->
+    <usb-device vendor-id="1008" product-id="14122" /><!-- HP Color LaserJet Enterprise M750 Printer series -->
+    <usb-device vendor-id="1008" product-id="14359" /><!-- HP LaserJet P2015 Printer -->
+    <usb-device vendor-id="1008" product-id="14378" /><!-- HP Color LaserJet Enterprise M553n -->
+    <usb-device vendor-id="1008" product-id="14890" /><!-- HP Color LaserJet Enterprise MFP M577 Series -->
+    <usb-device vendor-id="1008" product-id="15383" /><!-- HP Color LaserJet 2700n Printer -->
+    <usb-device vendor-id="1008" product-id="16426" /><!-- HP Laserjet Enterprise MFP M527dn -->
+    <usb-device vendor-id="1008" product-id="16919" /><!-- HP Color LaserJet CM1015 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="16938" /><!-- HP LaserJet Enterprise M506 series -->
+    <usb-device vendor-id="1008" product-id="17175" /><!-- HP Color LaserJet CM1017 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="17194" /><!-- HP LaserJet Enterprise Flow MFP M630z -->
+    <usb-device vendor-id="1008" product-id="17431" /><!-- HP Color LaserJet CP1514n Printer -->
+    <usb-device vendor-id="1008" product-id="17450" /><!-- HP Color LaserJet Enterprise Flow Multifunction M680z Printer -->
+    <usb-device vendor-id="1008" product-id="19991" /><!-- HP Color LaserJet CM1312 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="20247" /><!-- HP Color LaserJet CM1312nfi Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="20503" /><!-- HP Color LaserJet CP1518ni Printer -->
+    <usb-device vendor-id="1008" product-id="20759" /><!-- HP Color LaserJet CP5225 -->
+    <usb-device vendor-id="1008" product-id="21015" /><!-- HP Color LaserJet CP2025 Printer -->
+    <usb-device vendor-id="1008" product-id="21271" /><!-- HP Color LaserJet CP2025n Printer -->
+    <usb-device vendor-id="1008" product-id="21527" /><!-- HP Color LaserJet CP2025dn Printer -->
+    <usb-device vendor-id="1008" product-id="22034" /><!-- HP Officejet Pro 8000 Enterprise A811a -->
+    <usb-device vendor-id="1008" product-id="22570" /><!-- HP Color LaserJet Enterprise M552dn -->
+    <usb-device vendor-id="1008" product-id="22807" /><!-- HP Color LaserJet CM2320 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="23063" /><!-- HP Color LaserJet CM2320nf Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="23319" /><!-- HP Color LaserJet CM2320fxi Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="24850" /><!-- HP Officejet Pro 251dw Printer -->
+    <usb-device vendor-id="1008" product-id="25106" /><!-- HP Officejet Pro 276dw Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="25111" /><!-- HP Color LaserJet 4700 Printer -->
+    <usb-device vendor-id="1008" product-id="25362" /><!-- HP OfficeJet Pro 8740 All-in-One Printer -->
+    <usb-device vendor-id="1008" product-id="25367" /><!-- HP Color LaserJet 4730xs Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="25623" /><!-- HP LaserJet 5200 Printer -->
+    <usb-device vendor-id="1008" product-id="25898" /><!-- HP Laserjet Pro M501dn -->
+    <usb-device vendor-id="1008" product-id="26135" /><!-- HP LaserJet 5200L Printer -->
+    <usb-device vendor-id="1008" product-id="26391" /><!-- HP Color LaserJet 3000 Printer -->
+    <usb-device vendor-id="1008" product-id="26647" /><!-- HP Color LaserJet 3800 Printer -->
+    <usb-device vendor-id="1008" product-id="27159" /><!-- HP LaserJet 4240n Printer -->
+    <usb-device vendor-id="1008" product-id="27671" /><!-- HP Color LaserJet 4610n Printer -->
+    <usb-device vendor-id="1008" product-id="28439" /><!-- HP Color LaserJet CP6015dn Printer -->
+    <usb-device vendor-id="1008" product-id="28951" /><!-- HP CM8060 Color Multifunction Printer with Edgeline Technology -->
+    <usb-device vendor-id="1008" product-id="29207" /><!-- HP LaserJet M5035 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="29463" /><!-- HP LaserJet P3005 Printer -->
+    <usb-device vendor-id="1008" product-id="29719" /><!-- HP LaserJet 4345 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="29975" /><!-- HP LaserJet M3035 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="30231" /><!-- HP LaserJet P3004 Printer -->
+    <usb-device vendor-id="1008" product-id="30487" /><!-- HP CM8050 Color Multifunction Printer with Edgeline Technology -->
+    <usb-device vendor-id="1008" product-id="30743" /><!-- HP Color LaserJet CP3505n Printer -->
+    <usb-device vendor-id="1008" product-id="30999" /><!-- HP LaserJet M5025 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="31250" /><!-- HP OfficeJet Pro 8730 -->
+    <usb-device vendor-id="1008" product-id="31255" /><!-- HP LaserJet M3027 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="31511" /><!-- HP Color LaserJet CP4005n Printer -->
+    <usb-device vendor-id="1008" product-id="31767" /><!-- HP Color LaserJet CM6030 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="32018" /><!-- HP OfficeJet Pro 8210 -->
+    <usb-device vendor-id="1008" product-id="32023" /><!-- HP Color LaserJet CM4730 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="32810" /><!-- HP PageWide Managed Color E55650dn -->
+    <usb-device vendor-id="1008" product-id="33322" /><!-- HP PageWide Enterprise Color Flow MFP 586z -->
+    <usb-device vendor-id="1008" product-id="33559" /><!-- HP LaserJet M9050 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="33578" /><!-- HP PageWide Enterprise Color MFP 586dn -->
+    <usb-device vendor-id="1008" product-id="33815" /><!-- HP LaserJet 9040 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="34071" /><!-- HP Color LaserJet CP3525 Printer -->
+    <usb-device vendor-id="1008" product-id="34839" /><!-- HP Color LaserJet CP4020 Series Printer -->
+    <usb-device vendor-id="1008" product-id="35095" /><!-- HP LaserJet 5200LX Printer -->
+    <usb-device vendor-id="1008" product-id="35351" /><!-- HP Color LaserJet CM3530 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="36119" /><!-- HP LaserJet P3015 Printer -->
+    <usb-device vendor-id="1008" product-id="38167" /><!-- HP Color LaserJet CM6049 MFP -->
+    <usb-device vendor-id="1008" product-id="38423" /><!-- HP LaserJet M9059 MFP -->
+    <usb-device vendor-id="1008" product-id="38679" /><!-- HP LaserJet M4349 MFP -->
+    <usb-device vendor-id="1008" product-id="39191" /><!-- HP Color LaserJet CM4540 Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="39447" /><!-- HP LaserJet Enterprise 700 color MFP M775dn -->
+    <usb-device vendor-id="1008" product-id="39703" /><!-- HP Color LaserJet CP5520 Series Printer -->
+    <usb-device vendor-id="1008" product-id="39959" /><!-- HP LaserJet M4555 MFP -->
+    <usb-device vendor-id="1008" product-id="40215" /><!-- HP LaserJet Enterprise MFP M725 series -->
+    <usb-device vendor-id="1008" product-id="40234" /><!-- HP Color LaserJet Enterprise M751n -->
+    <usb-device vendor-id="1008" product-id="40471" /><!-- HP LaserJet Enterprise 500 MFP M525 Series -->
+    <usb-device vendor-id="1008" product-id="40490" /><!-- HP Color LaserJet Managed E75245dn -->
+    <usb-device vendor-id="1008" product-id="40727" /><!-- HP LaserJet Enterprise 500 Color MFP M575 -->
+    <usb-device vendor-id="1008" product-id="40746" /><!-- HP Color LaserJet Enterprise Flow MFP M776z -->
+    <usb-device vendor-id="1008" product-id="41258" /><!-- HP Color laserjet Enterprise M856dn -->
+    <usb-device vendor-id="1008" product-id="41514" /><!-- HP Color laserjet Managed E85055 -->
+    <usb-device vendor-id="1008" product-id="42007" /><!-- HP LaserJet Enterprise 500 Color M551 -->
+    <usb-device vendor-id="1008" product-id="42519" /><!-- HP LaserJet Enterprise 700 M712n -->
+    <usb-device vendor-id="1008" product-id="46634" /><!-- HP PageWide Enterprise Color 765dn -->
+    <usb-device vendor-id="1008" product-id="46890" /><!-- HP PageWide Managed Color E75160dn -->
+    <usb-device vendor-id="1008" product-id="50730" /><!-- HP Color LaserJet Pro MFP M479dw -->
+    <usb-device vendor-id="1008" product-id="50986" /><!-- HP PageWide Managed Color MFP P77450dn -->
+    <usb-device vendor-id="1008" product-id="51754" /><!-- HP LaserJet Enterprise M507n -->
+    <usb-device vendor-id="1008" product-id="52266" /><!-- HP LaserJet Enterprise Flow MFP M528c -->
+    <usb-device vendor-id="1008" product-id="53034" /><!-- HP Color LaserJet Managed E55040dw -->
+    <usb-device vendor-id="1008" product-id="53290" /><!-- HP Color LaserJet Managed Flow MFP E57540c -->
+    <usb-device vendor-id="1008" product-id="53777" /><!-- HP PageWide Enterprise Color 556dn -->
+    <usb-device vendor-id="1008" product-id="53802" /><!-- HP Laserjet Managed E50145dn -->
+    <usb-device vendor-id="1008" product-id="54033" /><!-- HP PageWide Pro 552dw Printer -->
+    <usb-device vendor-id="1008" product-id="54058" /><!-- HP LaserJet Managed Flow MFP E52645c -->
+    <usb-device vendor-id="1008" product-id="54314" /><!-- HP LaserJet Enterprise M406dn -->
+    <usb-device vendor-id="1008" product-id="54570" /><!-- HP LaserJet Enterprise MFP M430f -->
+    <usb-device vendor-id="1008" product-id="54801" /><!-- HP PageWide Pro 577dw Multifunction Printer -->
+    <usb-device vendor-id="1008" product-id="54826" /><!-- HP LaserJet Managed E40040dn -->
+    <usb-device vendor-id="1008" product-id="55082" /><!-- HP LaserJet Managed MFP E42540f -->
+    <usb-device vendor-id="1008" product-id="55338" /><!-- HP Color LaserJet Enterprise M455dn -->
+    <usb-device vendor-id="1008" product-id="55594" /><!-- HP Color LaserJet Enterprise MFP M480f -->
+    <usb-device vendor-id="1008" product-id="55850" /><!-- HP Color LaserJet Managed E45028dn -->
+    <usb-device vendor-id="1008" product-id="56106" /><!-- HP Color LaserJet Managed MFP E47528f -->
+    <usb-device vendor-id="1008" product-id="57386" /><!-- HP LaserJet Managed E60155dn -->
+    <usb-device vendor-id="1008" product-id="60970" /><!-- HP Color LaserJet Managed MFP E77422a -->
+    <usb-device vendor-id="1008" product-id="61226" /><!-- HP LaserJet MFP E72425a -->
+    <usb-device vendor-id="1008" product-id="62762" /><!-- HP Color LaserJet Managed MFP E87740 -->
+    <usb-device vendor-id="1008" product-id="63018" /><!-- HP LaserJet Managed MFP E82650 -->
+    <usb-device vendor-id="1008" product-id="63274" /><!-- HP Color LaserJet Managed MFP E78625 -->
+    <usb-device vendor-id="1008" product-id="63530" /><!-- HP LaserJet Managed MFP E73130 -->
+    <usb-device vendor-id="1008" product-id="63761" /><!-- HP PageWide Managed P55250dw -->
+    <usb-device vendor-id="1008" product-id="63786" /><!-- HP Color LaserJet Managed MFP E785 -->
+    <usb-device vendor-id="1008" product-id="64017" /><!-- HP PageWide Managed MFP P57750dw -->
+    <usb-device vendor-id="1008" product-id="64042" /><!-- HP LaserJet Managed MFP E730 -->
+    <usb-device vendor-id="1008" product-id="65041" /><!-- HP PageWide Pro 750dn -->
+    <usb-device vendor-id="1008" product-id="65066" /><!-- HP Color LaserJet Managed MFP E78223a -->
+    <!-- Epson printers (ESC/P-R driver for models without IPP) -->
+    <usb-device vendor-id="1208" />
+    <!-- Any USB printer-class device (Gutenprint drivers: Canon, Lexmark, dye-sub ...) -->
+    <usb-device class="7" />
+    <!-- Any printer that speaks IPP over USB (AirPrint/Mopria: Epson, Canon, Brother, ...) -->
+    <usb-device class="7" subclass="1" protocol="4" />
+</resources>

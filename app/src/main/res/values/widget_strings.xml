@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">Printer status</string>
+    <string name="widget_status_desc">Printer state, ink levels and quick actions</string>
+    <string name="widget_actions_name">Quick actions</string>
+    <string name="widget_actions_desc">One-tap print, test page, scan and connect</string>
+    <string name="widget_act_photo">Print last photo</string>
+    <string name="widget_act_photo_short">Photo</string>
+    <string name="widget_act_test">Test page</string>
+    <string name="widget_act_scan">Scan</string>
+    <string name="widget_act_connect">Connect</string>
+    <string name="widget_act_open">Open</string>
+    <string name="widget_no_printer">No printer</string>
+    <string name="widget_no_printer_hint">No printer — tap to open</string>
+    <string name="widget_not_connected">Not connected</string>
+    <string name="widget_connected">Connected</string>
+    <string name="widget_stale">last known</string>
+    <string name="widget_printing_job">Printing: %1$s</string>
+    <string name="widget_lowest_ink">lowest ink %1$d%%</string>
+    <string name="widget_ink_none">Ink levels not reported</string>
+    <string name="widget_last_ok">✓ %1$s · %2$s</string>
+    <string name="widget_last_fail">✕ %1$s · %2$s</string>
+    <string name="widget_tile_printer_label">Printer</string>
+    <string name="widget_tile_scan_label">Scan</string>
+    <string name="widget_dyn_open">Open %1$s</string>
+    <string name="widget_sc_scan_short">Scan</string>
+    <string name="widget_sc_scan_long">Scan a document</string>
+    <string name="widget_sc_test_short">Test page</string>
+    <string name="widget_sc_test_long">Print a test page</string>
+    <string name="widget_sc_photo_short">Last photo</string>
+    <string name="widget_sc_photo_long">Print the last photo</string>
+    <string name="widget_sc_connect_short">Connect</string>
+    <string name="widget_sc_connect_long">Connect the printer</string>
+    <string name="widget_photo_none">No photo found — pick one</string>
+</resources>

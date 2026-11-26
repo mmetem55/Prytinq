@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="scan_out" path="scan_out/" />
+    <cache-path name="log_out" path="log_out/" />
+    <cache-path name="pair" path="pair/" />
+</paths>

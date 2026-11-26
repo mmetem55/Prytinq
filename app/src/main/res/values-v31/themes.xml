@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ system splash: window colour follows the theme (white / black), icon is the app logo. -->
+    <style name="Theme.Prytinq" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/md_theme_light_background</item>
+        <item name="android:statusBarColor">@color/md_theme_light_background</item>
+        <item name="android:windowSplashScreenBackground">@color/md_theme_light_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose owns all theming; this is only the system splash/launch background so there's no white flash before Compose draws. -->
+    <style name="Theme.Prytinq" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/md_theme_light_background</item>
+        <item name="android:statusBarColor">@color/md_theme_light_background</item>
+    </style>
+</resources>

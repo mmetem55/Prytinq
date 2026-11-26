@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_status_name">حالة الطابعة</string>
+    <string name="widget_status_desc">الحالة ومستويات الحبر وإجراءات سريعة</string>
+    <string name="widget_actions_name">إجراءات سريعة</string>
+    <string name="widget_actions_desc">طباعة وصفحة اختبار ومسح وتوصيل بلمسة واحدة</string>
+    <string name="widget_act_photo">طباعة آخر صورة</string>
+    <string name="widget_act_photo_short">صورة</string>
+    <string name="widget_act_test">صفحة اختبار</string>
+    <string name="widget_act_scan">مسح</string>
+    <string name="widget_act_connect">توصيل</string>
+    <string name="widget_act_open">فتح</string>
+    <string name="widget_no_printer">لا طابعة</string>
+    <string name="widget_no_printer_hint">لا طابعة — اضغط للفتح</string>
+    <string name="widget_not_connected">غير متصلة</string>
+    <string name="widget_connected">متصلة</string>
+    <string name="widget_stale">آخر حالة معروفة</string>
+    <string name="widget_printing_job">جارٍ الطباعة: %1$s</string>
+    <string name="widget_lowest_ink">أدنى حبر %1$d%%</string>
+    <string name="widget_ink_none">مستويات الحبر غير متاحة</string>
+    <string name="widget_tile_printer_label">الطابعة</string>
+    <string name="widget_tile_scan_label">مسح</string>
+    <string name="widget_dyn_open">فتح %1$s</string>
+    <string name="widget_sc_scan_short">مسح</string>
+    <string name="widget_sc_scan_long">مسح مستند</string>
+    <string name="widget_sc_test_short">صفحة اختبار</string>
+    <string name="widget_sc_test_long">طباعة صفحة اختبار</string>
+    <string name="widget_sc_photo_short">آخر صورة</string>
+    <string name="widget_sc_photo_long">طباعة آخر صورة</string>
+    <string name="widget_photo_none">لم يتم العثور على صورة — اختر واحدة</string>
+    <string name="widget_sc_connect_short">توصيل</string>
+    <string name="widget_sc_connect_long">توصيل الطابعة</string>
+</resources>

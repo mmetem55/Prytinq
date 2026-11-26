@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp" android:background="@drawable/widget_bg" android:gravity="center_vertical">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/widget_dot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●" android:textSize="12sp" android:textColor="#2E9E5B" />
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:orientation="vertical">
+<TextView android:id="@+id/widget_name" android:text="HP Deskjet 1050" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/widget_fg" android:maxLines="1" android:ellipsize="end" android:textStyle="bold" />
+<TextView android:id="@+id/widget_cond" android:text="@string/cond_idle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" />
+</LinearLayout>
+<ImageView android:id="@+id/widget_btn_test" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginStart="6dp" android:padding="7dp" android:background="@drawable/widget_btn_round" android:src="@drawable/widget_ic_print" android:scaleType="fitCenter" android:contentDescription="@string/widget_act_test" />
+<ImageView android:id="@+id/widget_btn_scan" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginStart="6dp" android:padding="7dp" android:background="@drawable/widget_btn_round" android:src="@drawable/widget_ic_scan" android:scaleType="fitCenter" android:contentDescription="@string/widget_act_scan" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+<LinearLayout android:id="@+id/widget_row0" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="vertical" android:visibility="visible">
+<ProgressBar android:id="@+id/widget_pb0" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:minHeight="4dp" android:maxHeight="4dp" android:max="100" android:progress="80" android:progressTint="#757575" android:indeterminate="false" android:progressDrawable="@drawable/widget_progress" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/widget_sw0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●" android:textSize="9sp" android:textColor="#757575" />
+<TextView android:id="@+id/widget_pc0" android:text="80%" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" android:layout_marginStart="3dp" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:id="@+id/widget_row1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="vertical" android:visibility="visible">
+<ProgressBar android:id="@+id/widget_pb1" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:minHeight="4dp" android:maxHeight="4dp" android:max="100" android:progress="57" android:progressTint="#00A3D9" android:indeterminate="false" android:progressDrawable="@drawable/widget_progress" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/widget_sw1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●" android:textSize="9sp" android:textColor="#00A3D9" />
+<TextView android:id="@+id/widget_pc1" android:text="57%" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" android:layout_marginStart="3dp" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:id="@+id/widget_row2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="vertical" android:visibility="visible">
+<ProgressBar android:id="@+id/widget_pb2" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:minHeight="4dp" android:maxHeight="4dp" android:max="100" android:progress="33" android:progressTint="#D6197F" android:indeterminate="false" android:progressDrawable="@drawable/widget_progress" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/widget_sw2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●" android:textSize="9sp" android:textColor="#D6197F" />
+<TextView android:id="@+id/widget_pc2" android:text="33%" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" android:layout_marginStart="3dp" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:id="@+id/widget_row3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="vertical" android:visibility="visible">
+<ProgressBar android:id="@+id/widget_pb3" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:minHeight="4dp" android:maxHeight="4dp" android:max="100" android:progress="11" android:progressTint="#E6B800" android:indeterminate="false" android:progressDrawable="@drawable/widget_progress" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/widget_sw3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●" android:textSize="9sp" android:textColor="#E6B800" />
+<TextView android:id="@+id/widget_pc3" android:text="11%" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" android:layout_marginStart="3dp" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:id="@+id/widget_row4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="vertical" android:visibility="gone">
+<ProgressBar android:id="@+id/widget_pb4" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:minHeight="4dp" android:maxHeight="4dp" android:max="100" android:progress="0" android:indeterminate="false" android:progressDrawable="@drawable/widget_progress" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/widget_sw4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●" android:textSize="9sp" android:textColor="@color/widget_accent" />
+<TextView android:id="@+id/widget_pc4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" android:layout_marginStart="3dp" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:id="@+id/widget_row5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="vertical" android:visibility="gone">
+<ProgressBar android:id="@+id/widget_pb5" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:minHeight="4dp" android:maxHeight="4dp" android:max="100" android:progress="0" android:indeterminate="false" android:progressDrawable="@drawable/widget_progress" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/widget_sw5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●" android:textSize="9sp" android:textColor="@color/widget_accent" />
+<TextView android:id="@+id/widget_pc5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" android:layout_marginStart="3dp" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+<TextView android:id="@+id/widget_ink_none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="@color/widget_fg2" android:maxLines="1" android:ellipsize="end" android:layout_marginTop="8dp" android:visibility="gone" />
+</LinearLayout>
