@@ -7,6 +7,10 @@ Print and scan from an Android phone over USB, Wi-Fi or Bluetooth. No root, no h
 
 Developer: **mmetem55**
 
+<p align="center"><img src="docs/assets/screenshots/overview.jpg" alt="Prytinq screenshots: home, print preview, Print Studio, connection tools, settings"></p>
+
+[Watch the 44-second promo video](docs/assets/prytinq-promo.mp4)
+
 ## Features
 
 - Print documents (PDF, Word, text), photos and shared text: duplex, borderless, several pages per sheet, signature.
