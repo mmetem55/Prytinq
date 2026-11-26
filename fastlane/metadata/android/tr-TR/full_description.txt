@@ -1,0 +1,33 @@
+Prytinq, Android telefonundan USB, Wi-Fi, Wi-Fi Direct veya Bluetooth ile doğrudan yazdırır ve tarar. Root, ek uygulama ve hesap gerekmez. Yazıcı sürücüleri uygulamanın içindedir.
+
+<b>Yazdırma</b>
+• Belgeler (PDF, Word, metin, tablo), fotoğraflar ve paylaşılan metin
+• Yazdırmadan önce sayfa önizlemesi ile mürekkep ve kağıt tahmini
+• Çift taraflı, kenarlıksız, kağıt başına birden çok sayfa, imza
+• Android yazdırma hizmeti: her uygulamanın Yazdır menüsü yazıcını kullanabilir
+
+<b>Tarama</b>
+• PDF veya JPEG olarak tarama, kenar kırpma
+• Çevrimdışı metin tanıma (İngilizce, Türkçe)
+• Kaydet, paylaş veya e-postayla gönder
+
+<b>Baskı Stüdyosu</b>
+• QR kodlar, barkodlar, fotoğraf sayfaları, kolajlar ve takvimler
+• Önizlemeye dokun, sıkıştırarak yakınlaştır, sürükleyerek incele
+
+<b>Bağlantı araçları</b>
+• Wi-Fi Direct, yazıcının kendi ağına katılma, her marka için ev ağı kurulum rehberi
+• Yazıcı bilgileri ve tanılama, QR veya NFC ile eşleştirme
+
+<b>Daha fazlası</b>
+• Mürekkep seviyesi, kalan sayfa tahmini ve düşük mürekkep bildirimleri; kafa temizleme ve hizalama sihirbazı
+• Boyutu değiştirilebilir ana ekran widget'ları, başlatıcı kısayolları ve Hızlı Ayarlar karoları
+• Uygulama içi dil seçimiyle 17 dil; açık, koyu ve dinamik temalar
+
+<b>Sürücüler (özgür yazılım)</b>
+HPLIP (hpcups, hpps), Epson ESC/P-R, Gutenprint (Canon, Epson, Lexmark, PCL ve daha fazlası) ve IPP / AirPrint / Mopria. Desteklenen modeller uygulamada Ayarlar → Yazıcılar → Desteklenen yazıcılar altında listelenir. HP'nin kapalı kaynak eklentisini gerektiren modeller kullanılamaz olarak işaretlenir.
+
+<b>Gizlilik</b>
+Prytinq'te reklam, analiz ve hesap yoktur. Yalnızca kendi ağındaki veya kablolu yazıcı ve tarayıcılarla konuşur.
+
+Prytinq, GPL-2.0-or-later altında özgür yazılımdır. Yazıcı marka adları sahiplerine aittir; Prytinq onlarla bağlantılı değildir.

@@ -1,0 +1,60 @@
+# Draft F-Droid build metadata for fdroiddata (metadata/com.mmetem55.prytinq.yml).
+# Test-built with fdroidserver 2.4.6 (`fdroid build`, arm64-v8a, version code 192): success, scanner clean.
+# Not submitted. Copy it into a fork of https://gitlab.com/fdroid/fdroiddata, replace the
+# commit placeholders with the full hash the v0.2.1 tag points to, run `fdroid lint` and
+# `fdroid build -v -l com.mmetem55.prytinq`, then open a merge request (see docs/FDROID.md).
+Categories:
+  - System
+  - Graphics
+License: GPL-2.0-or-later
+AuthorName: mmetem55
+WebSite: https://github.com/mmetem55/Prytinq
+SourceCode: https://github.com/mmetem55/Prytinq
+IssueTracker: https://github.com/mmetem55/Prytinq/issues
+Changelog: https://github.com/mmetem55/Prytinq/releases
+
+AutoName: Prytinq
+
+RepoType: git
+Repo: https://github.com/mmetem55/Prytinq.git
+
+# One build per CPU family. versionCode in app/build.gradle.kts is 19; the Gradle script
+# turns it into 19 * 10 + n (armeabi-v7a 1, arm64-v8a 2, x86_64 3). Higher ABI digit wins
+# on devices that can run several, which matches the order F-Droid clients expect.
+Builds:
+  - versionName: 0.2.1
+    versionCode: 191
+    commit: v0.2.1
+    subdir: app
+    gradle:
+      - yes
+    output: build/outputs/apk/release/app-armeabi-v7a-release-unsigned.apk
+    ndk: r26c
+
+  - versionName: 0.2.1
+    versionCode: 192
+    commit: v0.2.1
+    subdir: app
+    gradle:
+      - yes
+    output: build/outputs/apk/release/app-arm64-v8a-release-unsigned.apk
+    ndk: r26c
+
+  - versionName: 0.2.1
+    versionCode: 193
+    commit: v0.2.1
+    subdir: app
+    gradle:
+      - yes
+    output: build/outputs/apk/release/app-x86_64-release-unsigned.apk
+    ndk: r26c
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+VercodeOperation:
+  - 10 * %c + 1
+  - 10 * %c + 2
+  - 10 * %c + 3
+UpdateCheckData: app/build.gradle.kts|versionCode\s*=\s*(\d+)|app/build.gradle.kts|versionName\s*=\s*"([\d.]+)"
+CurrentVersion: 0.2.1
+CurrentVersionCode: 193

@@ -14,4 +14,4 @@ Prytinq © 2026 mmetem55, GPL-2.0-or-later. It is built from the following compo
 | ZXing core | Apache-2.0 | © ZXing authors |
 | Kotlin, kotlinx.coroutines | Apache-2.0 | © JetBrains s.r.o. |
 
-Printer brand names and logos are trademarks of their owners and only identify the brand. Details: [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md).
+Printer brand names are trademarks of their owners and only identify the brand; no logos are bundled. Details: [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md).

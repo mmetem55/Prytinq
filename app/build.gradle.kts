@@ -26,7 +26,7 @@ android {
         externalNativeBuild { cmake { abiFilters("arm64-v8a", "armeabi-v7a", "x86_64") } }
     }
 
-    // Native drivers (HPLIP hpcups, Epson ESC/P-R, Gutenprint) for the three supported CPU families.
+    // Native drivers
     externalNativeBuild {
         cmake {
             path = file("src/main/cpp/CMakeLists.txt")
@@ -34,7 +34,7 @@ android {
         }
     }
 
-    // One APK per CPU family (smaller download) plus a universal APK that runs everywhere.
+    // One APK per CPU family plus a universal APK that runs everywhere.
     splits {
         abi {
             isEnable = true
@@ -51,7 +51,7 @@ android {
                 storePassword = keystoreProps.getProperty("storePassword")
                 keyAlias = keystoreProps.getProperty("keyAlias")
                 keyPassword = keystoreProps.getProperty("keyPassword")
-                // v1 too: some vendor installers (MIUI/HyperOS) are picky about APKs that carry only v2+ signatures.
+                // v1 too: some vendor installers are picky about APKs that carry only v2+ signatures.
                 enableV1Signing = true
                 enableV2Signing = true
                 enableV3Signing = true
@@ -61,9 +61,10 @@ android {
 
     buildTypes {
         release {
-            signingConfig = signingConfigs.getByName("release")
+            if (keystoreProps.containsKey("storeFile")) signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
+            vcsInfo.include = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
         debug {
@@ -84,6 +85,12 @@ android {
     buildFeatures {
         compose = true
     }
+
+    // F-Droid
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
     composeOptions {
         kotlinCompilerExtensionVersion = "1.5.14"
     }
@@ -101,6 +108,11 @@ android {
         jniLibs.useLegacyPackaging = true
         jniLibs.excludes += "**/x86/**"
     }
+}
+
+// The baseline-profile files are not reproducible across machines (F-Droid reproducible-builds guide).
+tasks.whenTaskAdded {
+    if (name.contains("ArtProfile")) enabled = false
 }
 
 // Each CPU-specific APK gets its own version code (base x 10 + n); the universal APK has the lowest.

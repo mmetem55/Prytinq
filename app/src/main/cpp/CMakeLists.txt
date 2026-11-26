@@ -1,6 +1,10 @@
 cmake_minimum_required(VERSION 3.22.1)
 project("hpcups_bridge")
 
+# Reproducible builds (F-Droid): no build paths in debug info, no build-id that depends on them.
+add_compile_options(-ffile-prefix-map=${CMAKE_SOURCE_DIR}=. -fdebug-prefix-map=${CMAKE_SOURCE_DIR}=.)
+add_link_options(-Wl,--build-id=none)
+
 # Real HPLIP source, vendored under hpcups/ (see docs/THIRD-PARTY.md for per-file license — mostly HP's BSD-3-clause-style license, ErnieFilter is
 # GPLv2), plus this project's own JNI orchestration layer.
 

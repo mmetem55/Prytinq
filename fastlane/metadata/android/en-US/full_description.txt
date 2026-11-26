@@ -1,0 +1,33 @@
+Prytinq prints and scans straight from an Android phone over USB, Wi-Fi, Wi-Fi Direct or Bluetooth. No root, no helper app, no account. The printer drivers are built into the app.
+
+<b>Print</b>
+• Documents (PDF, Word, text, spreadsheets), photos and shared text
+• Page preview and an estimate of the ink and paper needed before anything is printed
+• Duplex, borderless, several pages per sheet, signature
+• An Android print service, so every app's Print menu can use your printer
+
+<b>Scan</b>
+• Scan to PDF or JPEG with margin trimming
+• Offline text recognition (English, Turkish)
+• Save, share or send by e-mail
+
+<b>Print Studio</b>
+• QR codes, barcodes, photo sheets, collages and calendars
+• Tap the preview, pinch to zoom and drag to look closer
+
+<b>Connection tools</b>
+• Wi-Fi Direct, join the printer's own network, home-network setup guide for any maker
+• Printer details and diagnostics, QR or NFC pairing
+
+<b>More</b>
+• Ink levels, page-left estimate and low-ink notifications; head cleaning and alignment wizard
+• Resizable home-screen widgets, launcher shortcuts and Quick Settings tiles
+• 17 languages with an in-app language switch; light, dark and dynamic themes
+
+<b>Drivers (free software)</b>
+HPLIP (hpcups, hpps), Epson ESC/P-R, Gutenprint (Canon, Epson, Lexmark, PCL and more) and IPP / AirPrint / Mopria. Supported models are listed in the app under Settings → Printers → Supported printers. Models that need a closed-source HP plugin are marked as unavailable.
+
+<b>Privacy</b>
+Prytinq has no ads, no analytics and no account. It talks only to the printers and scanners you use, on your own network or cable.
+
+Prytinq is free software under the GPL-2.0-or-later. Printer brand names belong to their owners; Prytinq is not affiliated with them.

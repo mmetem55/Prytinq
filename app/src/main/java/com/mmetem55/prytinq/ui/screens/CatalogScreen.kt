@@ -135,20 +135,15 @@ private fun BrandList(models: List<CatalogModel>, onPick: (String) -> Unit) {
 
 @Composable
 private fun BrandBadge(name: String) {
-    val brand = Brand.fromText(name)
-    val res = BrandLogos.resFor(name)
-    when {
-        // Logos are wide wordmarks: a white rounded tile keeps dark ones readable in dark theme too.
-        brand != Brand.OTHER || res != null -> Box(
-            Modifier.size(width = 72.dp, height = 46.dp).background(androidx.compose.ui.graphics.Color.White, androidx.compose.foundation.shape.RoundedCornerShape(12.dp)).padding(7.dp),
-            contentAlignment = Alignment.Center,
-        ) {
-            val id = when (brand) { Brand.HP -> R.drawable.hp_logo; Brand.EPSON -> R.drawable.epson_logo; Brand.CANON -> R.drawable.canon_logo; else -> res!! }
-            androidx.compose.foundation.Image(androidx.compose.ui.res.painterResource(id), name, Modifier.fillMaxSize(), contentScale = androidx.compose.ui.layout.ContentScale.Fit)
-        }
-        else -> Box(Modifier.size(width = 72.dp, height = 46.dp).background(MaterialTheme.colorScheme.surface, androidx.compose.foundation.shape.RoundedCornerShape(12.dp)), contentAlignment = Alignment.Center) {
-            Text(name.take(1).uppercase(), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
-        }
+    // Maker names are shown as a coloured monogram: logos are trademarks of their owners and are not bundled.
+    // The hue comes from the name, so each maker keeps its own colour in both themes.
+    val dark = androidx.compose.foundation.isSystemInDarkTheme()
+    val hue = (name.lowercase().fold(7) { h, c -> (h * 31 + c.code) and 0xFFFF } % 360).toFloat()
+    val bg = androidx.compose.ui.graphics.Color.hsv(hue, if (dark) 0.35f else 0.18f, if (dark) 0.30f else 0.96f)
+    val fg = androidx.compose.ui.graphics.Color.hsv(hue, if (dark) 0.30f else 0.70f, if (dark) 0.98f else 0.38f)
+    val mono = name.split(' ', '-').filter { it.isNotBlank() }.take(2).joinToString("") { it.take(1) }.uppercase().ifBlank { "?" }
+    Box(Modifier.size(width = 72.dp, height = 46.dp).background(bg, androidx.compose.foundation.shape.RoundedCornerShape(14.dp)), contentAlignment = Alignment.Center) {
+        Text(mono, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = fg)
     }
 }
 

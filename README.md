@@ -36,8 +36,8 @@ Developer: **mmetem55**
 
 ```
 export JAVA_HOME=<JDK 17+>
-gradle assembleRelease      # SDK 36, NDK 26.2, CMake 3.22.1
-gradle testDebugUnitTest
+./gradlew assembleRelease  # SDK 36, NDK 26.2, CMake 3.22.1
+./gradlew testDebugUnitTest
 ```
 
 See [docs/BUILDING.md](docs/BUILDING.md) for signing and per-ABI outputs.
@@ -48,6 +48,7 @@ See [docs/BUILDING.md](docs/BUILDING.md) for signing and per-ABI outputs.
 |---|---|
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Package map, print and scan flow, native libraries |
 | [docs/BUILDING.md](docs/BUILDING.md) | Toolchain, signing, tests, release outputs |
+| [docs/FDROID.md](docs/FDROID.md) | F-Droid inclusion checklist and draft build recipe |
 | [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md) | Bundled code, licenses and local changes |
 | [docs/privacy-policy.md](docs/privacy-policy.md) | Privacy policy |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to work on the code |
@@ -55,4 +56,4 @@ See [docs/BUILDING.md](docs/BUILDING.md) for signing and per-ABI outputs.
 ## License
 
 GNU General Public License, version 2 or (at your option) any later version; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
-The program comes with no warranty. Printer brand names and logos belong to their owners.
+The program comes with no warranty. Printer brand names belong to their owners.

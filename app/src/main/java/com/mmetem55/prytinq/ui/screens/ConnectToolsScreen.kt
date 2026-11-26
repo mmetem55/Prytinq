@@ -163,7 +163,7 @@ private fun DirectTab(vm: ConnectToolsViewModel, onAddPrinter: (String, (Boolean
         }
         addMsg?.let { m -> item { Text(stringRes(m)) } }
         if (peers.isNotEmpty()) item { Text(stringRes(R.string.tools_direct_nearby), style = MaterialTheme.typography.titleSmall) }
-        items(peers, key = { it.address }) { p ->
+        items(peers.distinctBy { it.address }, key = { it.address }) { p ->
             Card(onClick = { d.connect(p) }, Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)) {
                 Column(Modifier.padding(14.dp)) {
                     Text(p.name.ifBlank { p.address }, fontWeight = FontWeight.SemiBold)
@@ -264,7 +264,7 @@ private fun SetupTab(vm: ConnectToolsViewModel, onAddPrinter: (String, (Boolean)
         if (ui.stage == 1) {
             item { Text(stringRes(R.string.tools_setup_pick), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold) }
             if (ui.networks.isEmpty()) item { Text(stringRes(R.string.tools_setup_none)) }
-            items(ui.networks, key = { it.ssid }) { n ->
+            items(ui.networks.distinctBy { it.ssid }, key = { it.ssid }) { n ->
                 Card(onClick = { selected = n; pass = "" }, Modifier.fillMaxWidth(),
                     colors = CardDefaults.cardColors(containerColor = if (selected?.ssid == n.ssid) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceContainerLow)) {
                     Column(Modifier.padding(14.dp)) {

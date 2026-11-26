@@ -57,6 +57,23 @@ object SupportedPrinters {
             out += CatalogModel(CatalogDriver.GUTENPRINT, clean(m.brandName), m.name, usb = m.mdl.isNotBlank(), wifi = false, bt = false, radioUnknown = true, unavailable = false,
                 sizes = m.sizes.size, media = m.media.size, maxDpi = 0, color = true, extra = m.family + if (canon) " · BJNP" else "")
         }
-        out.sortedWith(compareBy({ it.brand.lowercase() }, { it.name.lowercase() }))
+        // The driver data lists some models more than once (one row per USB id or variant). The list is keyed by
+        // driver, brand and name, so duplicates crashed the lazy list; merge them into one row instead.
+        merge(out).sortedWith(compareBy({ it.brand.lowercase() }, { it.name.lowercase() }))
     }
+
+    /** One row per [CatalogModel.key]; the rows that share a key are combined, keeping every transport any of them has. */
+    internal fun merge(models: List<CatalogModel>): List<CatalogModel> =
+        models.groupBy { it.key }.values.map { rows ->
+            if (rows.size == 1) rows[0] else rows.reduce { a, b ->
+                CatalogModel(
+                    a.driver, a.brand, a.name,
+                    usb = a.usb || b.usb, wifi = a.wifi || b.wifi, bt = a.bt || b.bt,
+                    radioUnknown = a.radioUnknown && b.radioUnknown,
+                    unavailable = a.unavailable && b.unavailable,
+                    sizes = maxOf(a.sizes, b.sizes), media = maxOf(a.media, b.media), maxDpi = maxOf(a.maxDpi, b.maxDpi),
+                    color = a.color || b.color, extra = a.extra.ifBlank { b.extra },
+                )
+            }
+        }
 }

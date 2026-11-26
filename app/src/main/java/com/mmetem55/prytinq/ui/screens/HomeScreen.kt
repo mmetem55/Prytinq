@@ -194,15 +194,10 @@ fun HomeScreen(
     }
 }
 
-/** Maker logo shown for the active printer: HP circle, Epson and Canon wordmarks, or a plain printer icon. */
+/** Printer icon for the active printer; the maker's logo is not bundled (trademark). */
 @Composable
 internal fun BrandLogo(brand: Brand?, modifier: Modifier = Modifier) {
-    when (brand) {
-        Brand.HP -> Image(painterResource(R.drawable.hp_logo), contentDescription = "HP", modifier = modifier.size(38.dp))
-        Brand.EPSON -> Image(painterResource(R.drawable.epson_logo), contentDescription = "Epson", modifier = modifier.width(46.dp))
-        Brand.CANON -> Image(painterResource(R.drawable.canon_logo), contentDescription = "Canon", modifier = modifier.width(52.dp))
-        else -> Icon(Icons.Filled.Print, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = modifier.size(30.dp))
-    }
+    Icon(Icons.Filled.Print, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = modifier.size(30.dp))
 }
 
 /** Big card at the top: which printer, is it ready, and the one button that makes sense right now. */

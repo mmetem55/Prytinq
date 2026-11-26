@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
@@ -104,7 +105,7 @@ fun LogsScreen(entries: List<LogEntry>, onBack: () -> Unit, onClear: () -> Unit,
                 verticalArrangement = Arrangement.spacedBy(12.dp),
                 modifier = Modifier.fillMaxSize().padding(padding),
             ) {
-                items(entries, key = { it.kind.name + it.time }) { LogCard(it, onCopy, onShareEntry = { e -> sharePreview = com.mmetem55.prytinq.LogExport.build(ctx, listOf(e)) }) }
+                itemsIndexed(entries, key = { i, e -> "${e.kind.name}${e.time}#$i" }) { _, it -> LogCard(it, onCopy, onShareEntry = { e -> sharePreview = com.mmetem55.prytinq.LogExport.build(ctx, listOf(e)) }) }
             }
         }
     }

@@ -1,0 +1,4 @@
+İlk sürüm.
+• Yazdırma, tarama ve Baskı Stüdyosu (QR kod, barkod, fotoğraf sayfası, kolaj, takvim)
+• USB, Wi-Fi, Wi-Fi Direct ve Bluetooth bağlantıları
+• Düzeltme: desteklenen yazıcı listesi iki kez listelenen modellerde artık çökmüyor

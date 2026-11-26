@@ -1,0 +1,4 @@
+First release.
+• Print, scan and Print Studio (QR codes, barcodes, photo sheets, collages, calendars)
+• USB, Wi-Fi, Wi-Fi Direct and Bluetooth connections
+• Fix: the supported-printer list no longer crashes on models listed twice

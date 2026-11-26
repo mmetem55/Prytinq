@@ -41,6 +41,14 @@ class UsbPrinterManager(private val context: Context) : Closeable {
         private const val STALL_LIMIT_MS = 120_000L
 
         fun isSupportedPrinter(device: UsbDevice): Boolean = HpCatalog.isSupported(device)
+
+        /**
+         * Bytes to hand to one bulk-OUT call: exactly one packet. A timed-out multi-packet transfer may already have delivered some packets while the call
+         * reports only "timeout" (usbfs loses the partial count), so retrying it would send those bytes twice and shift the printer's data stream by that
+         * much (the symptom: the first pages are fine, then garbage, and the app still reports success). One packet is either delivered whole or not at
+         * all, so a retry after a timeout is always safe.
+         */
+        fun unitFor(ep: UsbEndpoint, remaining: Int): Int = minOf(remaining, ep.maxPacketSize.coerceAtLeast(64))
     }
 
     sealed interface State {
@@ -307,7 +315,7 @@ class UsbPrinterManager(private val context: Context) : Closeable {
             var pos = off
             var lastProgress = SystemClock.elapsedRealtime()
             while (pos < off + len) {
-                val n = conn.bulkTransfer(out, buf, pos, minOf(CHUNK, off + len - pos), CHUNK_TIMEOUT_MS)
+                val n = conn.bulkTransfer(out, buf, pos, unitFor(out, off + len - pos), CHUNK_TIMEOUT_MS)
                 if (n > 0) { pos += n; lastProgress = SystemClock.elapsedRealtime() }
                 else if (SystemClock.elapsedRealtime() - lastProgress > STALL_LIMIT_MS) throw java.io.IOException("printer_not_responding")
                 else if (state.value !is State.Connected) throw java.io.IOException("not_connected")
@@ -394,7 +402,7 @@ class UsbPrinterManager(private val context: Context) : Closeable {
                 var pos = off
                 var lastProgress = SystemClock.elapsedRealtime()
                 while (pos < off + len) {
-                    val n = conn.bulkTransfer(out, buf, pos, minOf(CHUNK, off + len - pos), CHUNK_TIMEOUT_MS)
+                    val n = conn.bulkTransfer(out, buf, pos, unitFor(out, off + len - pos), CHUNK_TIMEOUT_MS)
                     if (n > 0) { pos += n; lastProgress = SystemClock.elapsedRealtime() }
                     else if (SystemClock.elapsedRealtime() - lastProgress > 20_000L) throw java.io.IOException("scanner_not_responding")
                     else if (state.value !is State.Connected) throw java.io.IOException("not_connected")
@@ -629,7 +637,7 @@ class UsbPrinterManager(private val context: Context) : Closeable {
         while (off < length) {
             if (cancelled()) throw java.util.concurrent.CancellationException("cancelled")
             val conn = connection ?: throw IllegalStateException("not_connected")
-            val n = synchronized(ioLock) { conn.bulkTransfer(current.endpointOut, buf, off, length - off, CHUNK_TIMEOUT_MS) }
+            val n = synchronized(ioLock) { conn.bulkTransfer(current.endpointOut, buf, off, unitFor(current.endpointOut, length - off), CHUNK_TIMEOUT_MS) }
             val started = SystemClock.elapsedRealtime()
             if (n > 0) {
                 off += n

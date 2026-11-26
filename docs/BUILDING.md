@@ -2,15 +2,15 @@
 
 ## Toolchain
 
-- JDK 17 or newer, Android SDK platform 36, NDK 26.2.11394342, CMake 3.22.1, Gradle 8.9 or newer (AGP 8.6, Kotlin 1.9.24).
+- JDK 17 or newer, Android SDK platform 36, NDK 26.2.11394342, CMake 3.22.1, Gradle 8.13 (use the wrapper: `./gradlew`; AGP 8.6, Kotlin 1.9.24).
 - `android.suppressUnsupportedCompileSdk=36` is set in `gradle.properties` because AGP 8.6 predates API 36.
 
 ## Commands
 
 ```
-gradle assembleRelease        # APKs in app/build/outputs/apk/release/
-gradle assembleDebug          # debug build, application id suffix .debug
-gradle testDebugUnitTest      # JVM tests (QR, barcode, pairing payloads)
+./gradlew assembleRelease        # APKs in app/build/outputs/apk/release/
+./gradlew assembleDebug          # debug build, application id suffix .debug
+./gradlew testDebugUnitTest      # JVM tests (QR, barcode, pairing payloads)
 ```
 
 `assembleRelease` produces four APKs from one source tree: `arm64-v8a`, `armeabi-v7a`, `x86_64` and `universal`.
@@ -35,6 +35,6 @@ Release builds use v2 and v3 signatures. Verify with `apksigner verify --print-c
 
 ## Release checklist
 
-1. `gradle testDebugUnitTest assembleRelease`
+1. `./gradlew testDebugUnitTest assembleRelease`
 2. Check native alignment of 64-bit libraries (`readelf -lW`, LOAD align 0x4000).
 3. `apksigner verify` every APK.

@@ -62,7 +62,16 @@ Authors named in the HPLIP headers: David Paschal, Don Welch, David Suffield. Di
 
 ## Brand logos
 
-`res/drawable-nodpi/brand_*`, `hp_logo`, `epson_logo`, `canon_logo` come from Wikimedia Commons (each company's Wikidata "logo image"). They are trademarks of their owners, used only to identify the printer brand; Prytinq is not affiliated with or endorsed by them. Some files are public domain only because of simple shapes, which is a copyright status, not a trademark one. Brands without a Commons logo use a letter badge.
+None are bundled. Printer makers are shown by name and a letter badge, because their logos are trademarks of their owners (F-Droid inclusion policy: no third-party trademark use without permission). Prytinq is not affiliated with or endorsed by any printer maker.
+
+## Binary data files in the source tree
+
+| File | Origin |
+|---|---|
+| `app/src/main/assets/tessdata/eng.traineddata`, `tur.traineddata` | Unmodified `tessdata_fast` models from <https://github.com/tesseract-ocr/tessdata_fast> (Apache-2.0). Data, not executable code. |
+| `app/src/main/assets/printers.json`, `escpr_models.json`, `gutenprint/catalog.json`, `gutenprint/xml/` | Generated from the HPLIP, Epson ESC/P-R and Gutenprint driver data listed above (GPL-2.0-or-later). |
+
+No `.jar`, `.aar`, `.so` or other prebuilt executable is committed. Native code is built from the C and C++ sources in `app/src/main/cpp` with the NDK.
 
 ## License consequence
 
