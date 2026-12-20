@@ -46,7 +46,7 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Determine release tag
+      - name: Determine release tag and version
         id: meta
         env:
           INPUT_TAG: ${{ inputs.tag }}
@@ -56,7 +56,9 @@ jobs:
           else
             TAG="${GITHUB_REF_NAME}"
           fi
+          VERSION="${TAG#v}"
           echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
 
       - name: Prepare signing keystore
         env:
@@ -70,12 +72,12 @@ jobs:
             exit 1
           fi
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > prytinq-release.jks
-          cat <<EOF > keystore.properties
+          cat <<PROPS > keystore.properties
           storeFile=prytinq-release.jks
           storePassword=${KEYSTORE_PASSWORD}
           keyAlias=${KEY_ALIAS}
           keyPassword=${KEY_PASSWORD}
-          EOF
+          PROPS
 
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
@@ -83,17 +85,26 @@ jobs:
       - name: Run unit tests & build signed release APKs
         run: ./gradlew testDebugUnitTest assembleRelease --stacktrace
 
-      - name: Verify APK signatures
+      - name: Verify APK signatures and rename artifacts
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
         run: |
           APKSIGNER="${ANDROID_HOME}/build-tools/36.0.0/apksigner"
-          for apk in app/build/outputs/apk/release/*.apk; do
+          mkdir -p dist-apks
+          for apk in app/build/outputs/apk/release/app-*-release.apk; do
             echo "Verifying ${apk}..."
             "$APKSIGNER" verify --print-certs "$apk"
+            base="$(basename "$apk")"
+            arch="${base#app-}"
+            arch="${arch%-release.apk}"
+            cp "$apk" "dist-apks/Prytinq-${VERSION}-${arch}-release.apk"
           done
+          ls -lh dist-apks/
 
       - name: Generate release notes
         env:
           TAG: ${{ steps.meta.outputs.tag }}
+          VERSION: ${{ steps.meta.outputs.version }}
         run: |
           PREV_TAG="$(git tag --sort=-creatordate | grep -vxF "$TAG" | head -n 1 || true)"
           if [ -n "$PREV_TAG" ]; then
@@ -105,7 +116,7 @@ jobs:
             COMMITS="Initial release"
           fi
           {
-            echo "## Prytinq ${TAG}"
+            echo "## Prytinq ${VERSION}"
             echo ""
             echo "Changes made"
             echo ""
@@ -119,9 +130,9 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
-          name: ${{ steps.meta.outputs.tag }}
+          name: ${{ steps.meta.outputs.version }}
           body_path: release_notes.md
-          files: app/build/outputs/apk/release/*.apk
+          files: dist-apks/*.apk
           draft: false
           prerelease: false
 
