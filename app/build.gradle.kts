@@ -19,8 +19,8 @@ android {
         applicationId = "com.mmetem55.prytinq"
         minSdk = 26
         targetSdk = 36
-        versionCode = 19
-        versionName = "0.2.1"
+        versionCode = 20
+        versionName = "0.2.2"
 
         vectorDrawables.useSupportLibrary = true
         externalNativeBuild { cmake { abiFilters("arm64-v8a", "armeabi-v7a", "x86_64") } }
