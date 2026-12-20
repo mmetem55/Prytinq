@@ -12,7 +12,7 @@ use crate::engine::{jstring_to_string, try_acquire_engine};
 use crate::pipe::{ignore_sigpipe, RasterPipe};
 
 extern "C" {
-    fn PrytinqRunFilter(
+    fn prytinq_hpcups_run_filter(
         ppd_path: *const c_char,
         raster_path: *const c_char,
         options: *const c_char,
@@ -127,7 +127,7 @@ pub fn open(env: &mut JNIEnv, ppd_file: JString, options: JString, tmp_dir: JStr
             let user = cstr("android");
             let title = cstr("Prytinq");
             let rc = unsafe {
-                PrytinqRunFilter(
+                prytinq_hpcups_run_filter(
                     ppd.as_ptr(),
                     path.as_ptr(),
                     options.as_ptr(),
