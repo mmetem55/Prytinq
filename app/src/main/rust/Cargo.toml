@@ -1,0 +1,20 @@
+[package]
+name = "prytinq_core"
+version = "0.2.2"
+edition = "2021"
+license = "GPL-2.0-or-later"
+
+[lib]
+name = "prytinq_core"
+crate-type = ["staticlib"]
+
+[dependencies]
+jni = "0.21"
+libc = "0.2"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = false

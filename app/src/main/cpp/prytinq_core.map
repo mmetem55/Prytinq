@@ -1,0 +1,7 @@
+{
+  global:
+    JNI_OnLoad;
+    Java_com_mmetem55_prytinq_*;
+  local:
+    *;
+};
