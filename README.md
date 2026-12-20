@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/icon.png" width="96" height="96" alt="Prytinq logo">
+  <img src="docs/assets/icon.png" width="104" height="104" alt="Prytinq logo">
 </p>
 
 <h1 align="center">Prytinq</h1>
