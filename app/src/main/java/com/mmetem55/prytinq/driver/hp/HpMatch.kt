@@ -71,7 +71,7 @@ object HpMatch {
         if (models !== cachedModels) {
             cachedIndex = models
                 .sortedByDescending { it.driverOk }
-                .flatMap { model -> bluetoothPrefixes(model.name).map { it to model } }
+                .flatMap { model -> bluetoothPrefixes(model.name, model.aliases).map { it to model } }
                 .sortedByDescending { it.first.length }
             cachedModels = models
         }
