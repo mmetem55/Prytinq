@@ -1,0 +1,17 @@
+# Signing keys and secrets
+keystore.properties
+*.jks
+*.keystore
+
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store
