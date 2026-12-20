@@ -80,7 +80,15 @@ target_include_directories(gutenprint_engine PRIVATE ${GP_DIR} ${GP_DIR}/include
 target_compile_definitions(gutenprint_engine PRIVATE
     HAVE_CONFIG_H
     PKGXMLDATADIR="/nonexistent" PKGMODULEDIR="/nonexistent" PACKAGE_LOCALE_DIR="/nonexistent"
-    PACKAGE_DATA_DIR="/nonexistent" PACKAGE_LIB_DIR="/nonexistent" PACKAGE_BIN_DIR="/nonexistent" SBINDIR="/nonexistent")
+    PACKAGE_DATA_DIR="/nonexistent" PACKAGE_LIB_DIR="/nonexistent" PACKAGE_BIN_DIR="/nonexistent" SBINDIR="/nonexistent"
+    cupsRasterOpen=gp_cupsRasterOpen
+    cupsRasterReadHeader2=gp_cupsRasterReadHeader2
+    cupsRasterReadPixels=gp_cupsRasterReadPixels
+    cupsRasterWriteHeader2=gp_cupsRasterWriteHeader2
+    cupsRasterWritePixels=gp_cupsRasterWritePixels
+    cupsRasterClose=gp_cupsRasterClose
+    ppdOpenFile=gp_ppdOpenFile
+    ppdClose=gp_ppdClose)
 target_compile_options(gutenprint_engine PRIVATE -O2 -w -fvisibility=hidden -ffunction-sections -fdata-sections -fno-strict-aliasing -fPIC)
 
 # 4. Unified Rust core (libprytinq_core.a) linked with all 3 static engines into one shared library.
