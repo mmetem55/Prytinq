@@ -146,7 +146,7 @@ class PrinterHub(
             val p = bluetooth.find(sel.removePrefix("bt:"))
             if (p != null) {
                 val model = EscprCatalog.find(null, p.name)
-                val hp = if (model == null) HpMatch.find(p.name) else null
+                val hp = if (model == null) HpMatch.findBluetooth(p.name) else null
                 if (hp != null) return ActivePrinter(sel, hp.name, Brand.HP, Transport.BLUETOOTH, bluetooth.enabled, hp.profile, null, family = hp.techClass, bluetooth = p, hpRaw = true)
                 val gpB = if (model == null) com.mmetem55.prytinq.driver.gutenprint.GutenprintCatalog.find(productName = p.name) else null
                 if (gpB != null) return ActivePrinter(sel, gpB.name, gpB.brand, Transport.BLUETOOTH, bluetooth.enabled,
