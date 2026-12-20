@@ -116,6 +116,7 @@ pub fn open(env: &mut JNIEnv, ppd_file: JString, options: JString, tmp_dir: JStr
     let spawned = thread::Builder::new()
         .name("prytinq-hp".to_string())
         .spawn(move || {
+            let ctx = ctx;
             let WorkerCtx {
                 job,
                 read_fd,

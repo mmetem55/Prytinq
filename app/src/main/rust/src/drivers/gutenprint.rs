@@ -206,6 +206,7 @@ pub fn open(
     let spawned = thread::Builder::new()
         .name("prytinq-gp".to_string())
         .spawn(move || {
+            let ctx = ctx;
             let WorkerCtx {
                 job,
                 read_fd,
