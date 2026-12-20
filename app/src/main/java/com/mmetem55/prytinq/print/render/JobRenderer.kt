@@ -48,7 +48,7 @@ class JobRenderer(
     ): Int {
         // HP PostScript-only models (hpps) take PostScript, not the hpcups raster languages.
         if (profile.ps != null) return renderToPostScript(out, cancelled, progress)
-        check(HpcupsNative.isAvailable) { "Native raster engine (libhpcups_bridge) is not available on this device (needs arm64-v8a)." }
+        check(HpcupsNative.isAvailable) { "Native raster engine (libprytinq_core) is not available on this device." }
         require(sheets.isNotEmpty()) { "No pages selected" }
         val hp = profile.hp
         if (hp == null || hp.language !in HpDriverData.SUPPORTED) throw java.io.IOException("hp_driver_unsupported")

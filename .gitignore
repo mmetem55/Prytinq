@@ -15,3 +15,6 @@ local.properties
 .idea/
 *.iml
 .DS_Store
+
+# Rust build output
+app/src/main/rust/target/

@@ -1,15 +1,13 @@
 # Native code
 
-Three shared libraries built by `CMakeLists.txt`; see `docs/ARCHITECTURE.md` for how Kotlin calls them and `docs/THIRD-PARTY.md` for sources and licenses.
+All three C/C++ printer engines are compiled as static libraries by `CMakeLists.txt` and linked with the unified Rust core (`app/src/main/rust/`) into a single shared library: `libprytinq_core.so`.
 
-| Directory | Library | Contents |
+| Directory | Static Target | Contents |
 |---|---|---|
-| `hpcups/` | `libhpcups_bridge.so` | HPLIP `prnt/hpcups` filter classes (vendored, marked `Android port` edits) |
-| `hpcups_bridge/` | same | `hpcups_jni.cpp` (pipe and worker thread around the filter), `cups_shim/` (stand-ins for the CUPS raster and PPD calls), `android_utils_shim.cpp` |
-| `jpeg/` | same | libjpeg-turbo 2.1.5.1 as plain C |
-| `escpr/` | `libescprbridge.so` | Epson ESC/P-R (`lib/`, `src/`), `escpr_session.*`, `escpr_jni.cpp` |
-| `gutenprint/` | `libgutenprintbridge.so` | Gutenprint (`lib/`, `include/`), `filter/` glue, `bridge/gp_jni.cpp` |
+| `hpcups/` | `hpcups_engine` | HPLIP `prnt/hpcups` filter classes (vendored, marked `Android port` edits) |
+| `hpcups_bridge/` | `hpcups_engine` | `cups_shim/` and `android_utils_shim.cpp` |
+| `jpeg/` | `hpcups_engine` | libjpeg-turbo 2.1.5.1 as plain C |
+| `escpr/` | `escpr_engine` | Epson ESC/P-R (`lib/`, `src/`), `escpr_session.*` |
+| `gutenprint/` | `gutenprint_engine` | Gutenprint (`lib/`, `include/`), `filter/` glue, `bridge/gp_header.c` |
 
-Driver classes of `hpcups` that need HP's closed plugins (`ljzjstream`, `ljzxstream`) are not built.
-`hpps` (PostScript printers) is implemented in Kotlin (`driver/hp/PostScriptWriter.kt`).
-Libraries are linked with 16 KB maximum page size, section garbage collection and identical-code folding.
+`prytinq_core.map` exports only `JNI_OnLoad` and `Java_com_mmetem55_prytinq_*`. All libraries are linked with 16 KB maximum page size, section garbage collection, and identical-code folding.

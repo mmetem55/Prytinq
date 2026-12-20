@@ -1,11 +1,13 @@
 package com.mmetem55.prytinq.driver.gutenprint
 
+import com.mmetem55.prytinq.driver.core.PrytinqCoreNative
+
 /** Receives the printer bytes Gutenprint produces, as they appear. Return false to abort the job. */
 fun interface GutenprintSink { fun write(data: ByteArray, len: Int): Boolean }
 
-/** JNI bridge to Gutenprint 5.3.5 (the whole library: canon, escp2/Epson, pcl, lexmark, dyesub, dpl, ps and raw). */
+/** JNI façade for Gutenprint 5.3.5 hosted inside the unified Rust core (`libprytinq_core.so`). */
 object GutenprintNative {
-    init { System.loadLibrary("gutenprintbridge") }
+    init { PrytinqCoreNative.ensureLoaded() }
 
     external fun init(dataDir: String): Int
     external fun open(

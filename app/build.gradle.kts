@@ -19,11 +19,16 @@ android {
         applicationId = "com.mmetem55.prytinq"
         minSdk = 26
         targetSdk = 36
-        versionCode = 20
-        versionName = "0.2.2"
+        versionCode = 21
+        versionName = "0.2.3"
 
         vectorDrawables.useSupportLibrary = true
-        externalNativeBuild { cmake { abiFilters("arm64-v8a", "armeabi-v7a", "x86_64") } }
+        externalNativeBuild {
+            cmake {
+                abiFilters("arm64-v8a", "armeabi-v7a", "x86_64")
+                arguments("-DRUST_TARGET_DIR=${project.file("src/main/rust/target").absolutePath}")
+            }
+        }
     }
 
     // Native drivers
@@ -155,4 +160,24 @@ dependencies {
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+}
+
+// Build the unified Rust core staticlib (libprytinq_core.a) before CMake links libprytinq_core.so.
+val rustDir = project.file("src/main/rust")
+val buildRustCore = tasks.register<Exec>("buildRustCore") {
+    workingDir = rustDir
+    val ndkHome = System.getenv("ANDROID_NDK_HOME")
+        ?: android.ndkDirectory.absolutePath
+    environment("ANDROID_NDK_HOME", ndkHome)
+    commandLine(
+        "cargo", "ndk",
+        "-t", "arm64-v8a",
+        "-t", "armeabi-v7a",
+        "-t", "x86_64",
+        "--platform", "26",
+        "build", "--release",
+    )
+}
+tasks.matching { it.name.startsWith("configureCMake") || it.name.startsWith("buildCMake") }.configureEach {
+    dependsOn(buildRustCore)
 }
