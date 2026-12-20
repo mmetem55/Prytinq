@@ -55,5 +55,5 @@ See [docs/BUILDING.md](docs/BUILDING.md) for signing and per-ABI outputs.
 
 ## License
 
-GNU General Public License, version 2 or (at your option) any later version; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+GNU General Public License, version 2 or later; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 The program comes with no warranty. Printer brand names belong to their owners.
