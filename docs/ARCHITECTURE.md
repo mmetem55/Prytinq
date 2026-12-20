@@ -41,13 +41,16 @@ Single-module Android app (`app/`), package `com.mmetem55.prytinq`, UI in Jetpac
 
 `ScanViewModel` → `ScannerLocator` picks a backend for the active printer → backend returns page images → `ScanExport` writes PDF / DOCX / image files.
 
-## Native code (`app/src/main/cpp`)
+## Native code (`app/src/main/rust` + `app/src/main/cpp`)
 
-| Library | Sources | Kotlin side |
+All three printer engines (`hpcups_engine`, `escpr_engine`, `gutenprint_engine`) are compiled as static C/C++ libraries and linked behind a single Rust core (`libprytinq_core.so`).
+
+| Layer | Sources | Kotlin side |
 |---|---|---|
-| `libhpcups_bridge.so` | `hpcups/` (HPLIP), `hpcups_bridge/` (JNI, CUPS shim), `jpeg/` | `driver.hp.HpcupsNative` |
-| `libescprbridge.so` | `escpr/` (Epson) | `driver.epson.EscprNative` |
-| `libgutenprintbridge.so` | `gutenprint/` | `driver.gutenprint.GutenprintNative` |
+| `libprytinq_core.so` | `app/src/main/rust/` (`engine.rs`, `pipe.rs`, `sink.rs`, `drivers/*.rs`, `lib.rs`) | `driver.core.PrytinqCoreNative` |
+| `hpcups_engine` (static) | `hpcups/` (HPLIP), `hpcups_bridge/` (CUPS shim), `jpeg/` | `driver.hp.HpcupsNative` |
+| `escpr_engine` (static) | `escpr/` (Epson) | `driver.epson.EscprNative` |
+| `gutenprint_engine` (static) | `gutenprint/` (`bridge/gp_header.c`) | `driver.gutenprint.GutenprintNative` |
 
 JNI function names contain the Kotlin package path; rename a native class together with its C symbols.
 

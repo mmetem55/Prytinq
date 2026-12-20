@@ -2,7 +2,7 @@
 
 ## Toolchain
 
-- JDK 17 or newer, Android SDK platform 36, NDK 26.2.11394342, CMake 3.22.1, Gradle 8.13 (use the wrapper: `./gradlew`; AGP 8.6, Kotlin 1.9.24).
+- JDK 17 or newer, Android SDK platform 36, NDK 26.2.11394342, CMake 3.22.1, Gradle 8.13 (use the wrapper: `./gradlew`; AGP 8.6, Kotlin 1.9.24), Rust stable with `cargo-ndk` and targets `aarch64-linux-android`, `armv7-linux-androideabi`, `x86_64-linux-android`.
 - `android.suppressUnsupportedCompileSdk=36` is set in `gradle.properties` because AGP 8.6 predates API 36.
 
 ## Commands

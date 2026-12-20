@@ -22,7 +22,7 @@ pub extern "system" fn Java_com_mmetem55_prytinq_driver_core_PrytinqCoreNative_n
     env: JNIEnv,
     _cls: JClass,
 ) -> jstring {
-    env.new_string("prytinq-core-rust-0.2.2")
+    env.new_string("prytinq-core-rust-0.2.3")
         .map(|s| s.into_raw())
         .unwrap_or(std::ptr::null_mut())
 }
